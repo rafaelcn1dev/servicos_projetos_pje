@@ -1,7 +1,7 @@
 @echo off
 title Criminal
 cd /d C:\dev\criminal
-set "JAVA_HOME=C:\Users\rafacTJ\jdk8u232-b09"
+set "JAVA_HOME=%USERPROFILE%\jdk8u232-b09"
 set "PATH=%JAVA_HOME%\bin;%PATH%"
 call mvn clean package -DskipTests || (echo Build falhou. & exit /b 1)
 

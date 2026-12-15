@@ -242,15 +242,36 @@ if not exist "%PROJECT_DIR%" (
     exit /b 1
 )
 
+REM ---------------------------------------------------------------------------
+REM Perguntar o caminho do repositorio do frontend (pje2-web)
+REM ---------------------------------------------------------------------------
+set "FRONT_DIR="
+set /p FRONT_DIR="Informe o caminho completo do frontend do PJe (ex: C:\dev\pje2-web): "
+
+set "FRONT_DIR=%FRONT_DIR:"=%"
+for /f "tokens=* delims= " %%A in ("%FRONT_DIR%") do set "FRONT_DIR=%%A"
+:TRIM_TRAILING_SPACE_FRONT
+if "%FRONT_DIR:~-1%"==" " (
+    set "FRONT_DIR=%FRONT_DIR:~0,-1%"
+    goto :TRIM_TRAILING_SPACE_FRONT
+)
+
+if not exist "%FRONT_DIR%" (
+    echo [ERRO] Diretorio do frontend nao encontrado: %FRONT_DIR%
+    pause
+    exit /b 1
+)
+
 echo.
 echo  Repositorio do projeto: %PROJECT_DIR%
+echo  Repositorio do frontend: %FRONT_DIR%
 echo =========================================
 echo.
 
 REM ---------------------------------------------------------------------------
 REM 2.1 Copiar arquivos de configuracao do JBoss (1G)
 REM ---------------------------------------------------------------------------
-echo [1/6] Copiando configuracao do JBoss 1G...
+echo [1/8] Copiando configuracao do JBoss 1G...
 
 if not exist "%JBOSS_HOME%\standalone\configuration" mkdir "%JBOSS_HOME%\standalone\configuration"
 
@@ -264,7 +285,7 @@ echo       OK - 1G configurado.
 REM ---------------------------------------------------------------------------
 REM 2.2 Copiar arquivos de configuracao do JBoss (2G)
 REM ---------------------------------------------------------------------------
-echo [2/6] Copiando configuracao do JBoss 2G...
+echo [2/8] Copiando configuracao do JBoss 2G...
 
 if not exist "%JBOSS_HOME%\standalone2\configuration" mkdir "%JBOSS_HOME%\standalone2\configuration"
 
@@ -278,7 +299,7 @@ echo       OK - 2G configurado.
 REM ---------------------------------------------------------------------------
 REM 2.3 Copiar documentacao do projeto
 REM ---------------------------------------------------------------------------
-echo [3/6] Copiando documentacao...
+echo [3/8] Copiando documentacao...
 
 copy /y "%SCRIPT_DIR%project-files\SETUP-AMBIENTE-DEV.md" "%PROJECT_DIR%\SETUP-AMBIENTE-DEV.md" >nul
 
@@ -288,7 +309,7 @@ REM ---------------------------------------------------------------------------
 REM 2.4 Copiar configuracoes do VS Code / Kiro (.vscode), incluindo o
 REM     start-dev.bat e seu script auxiliar fix-logging-abspath.vbs
 REM ---------------------------------------------------------------------------
-echo [4/6] Copiando configuracoes do Kiro/VS Code (.vscode)...
+echo [4/8] Copiando configuracoes do Kiro/VS Code (.vscode)...
 
 if not exist "%PROJECT_DIR%\.vscode" mkdir "%PROJECT_DIR%\.vscode"
 
@@ -306,7 +327,7 @@ REM     agora e so muda novamente se o install.bat for executado outra vez.
 REM     A reescrita e feita via PowerShell para preservar corretamente as
 REM     demais linhas (que contem %, !, "rem", etc.).
 REM ---------------------------------------------------------------------------
-echo [5/6] Gravando PJE_HOME no 0.1 init.bat...
+echo [5/8] Gravando PJE_HOME no 0.1 init.bat...
 
 set "INIT_BAT=%SCRIPT_DIR%0.1 init.bat"
 if exist "%INIT_BAT%" (
@@ -321,6 +342,20 @@ if exist "%INIT_BAT%" (
     echo       [AVISO] "0.1 init.bat" nao encontrado em %SCRIPT_DIR%; PJE_HOME nao foi atualizado.
 )
 
+REM Grava o caminho do frontend na linha "cd /d" do pje-front.bat
+set "FRONT_BAT=%SCRIPT_DIR%pje-front.bat"
+if exist "%FRONT_BAT%" (
+    powershell -NoProfile -Command ^
+        "$f = '%FRONT_BAT%';" ^
+        "$dir = '%FRONT_DIR%';" ^
+        "$lines = Get-Content -LiteralPath $f;" ^
+        "$out = $lines | ForEach-Object { if ($_ -match '^\s*cd\s+/d\s+') { 'cd /d ' + $dir } else { $_ } };" ^
+        "Set-Content -LiteralPath $f -Value $out -Encoding Default"
+    echo       OK - frontend definido como %FRONT_DIR% em pje-front.bat
+) else (
+    echo       [AVISO] "pje-front.bat" nao encontrado em %SCRIPT_DIR%; caminho do frontend nao foi atualizado.
+)
+
 REM ---------------------------------------------------------------------------
 REM 2.6 Copiar o server.properties externo para %JCR_DIR% (%USERPROFILE%\jcr).
 REM     O jcr-storage-server procura esse arquivo em
@@ -329,7 +364,7 @@ REM     (definido no setenv.bat do Tomcat). Se ele nao existir, o Spring emite
 REM     o WARN "Could not load properties from URL [file:.../jcr/server.properties]".
 REM     Copiamos sempre (mesmo em reinstalacao) para garantir que exista.
 REM ---------------------------------------------------------------------------
-echo [6/6] Copiando server.properties do JCR...
+echo [6/8] Copiando server.properties do JCR...
 
 if not exist "%JCR_DIR%" mkdir "%JCR_DIR%"
 
@@ -343,6 +378,64 @@ if exist "%SCRIPT_DIR%jcr\server.properties" (
 ) else (
     echo       [AVISO] "%SCRIPT_DIR%jcr\server.properties" nao encontrado; server.properties nao foi copiado.
 )
+
+REM ---------------------------------------------------------------------------
+REM 2.7 Copiar settings.xml e settings-security.xml do Maven para
+REM     %USERPROFILE%\.m2 (substitui os arquivos existentes).
+REM ---------------------------------------------------------------------------
+echo [7/8] Copiando settings.xml e settings-security.xml do Maven...
+
+if not exist "%USERPROFILE%\.m2" mkdir "%USERPROFILE%\.m2"
+
+for %%F in (settings.xml settings-security.xml) do (
+    if exist "%SCRIPT_DIR%%%F" (
+        copy /y "%SCRIPT_DIR%%%F" "%USERPROFILE%\.m2\%%F" >nul
+        if exist "%USERPROFILE%\.m2\%%F" (
+            echo       OK - %%F copiado para %USERPROFILE%\.m2
+        ) else (
+            echo       [ERRO] Falha ao copiar %%F para %USERPROFILE%\.m2
+        )
+    ) else (
+        echo       [AVISO] "%SCRIPT_DIR%%%F" nao encontrado; %%F nao foi copiado.
+    )
+)
+
+REM ---------------------------------------------------------------------------
+REM 2.8 Criar/atualizar as variaveis de ambiente do USUARIO (HKCU\Environment)
+REM     e adicionar os diretorios necessarios ao Path do usuario. Nao exige
+REM     administrador. Terminais ja abertos so enxergam os novos valores
+REM     depois de reabertos.
+REM ---------------------------------------------------------------------------
+echo [8/8] Configurando variaveis de ambiente do usuario...
+
+set "NVM_HOME_DIR=%USERPROFILE%\AppData\Roaming\nvm"
+set "NVM_SYMLINK_DIR=C:\Program Files\nodejs"
+set "PJEOFFICE_DIR=C:\Program Files\PJeOffice Pro"
+
+setx JAVA_HOME "%JAVA_DIR%" >nul
+setx JRE_HOME "%JAVA_DIR%\jre" >nul
+setx MAVEN_HOME "%MAVEN_DIR%" >nul
+setx M2_HOME "%MAVEN_DIR%" >nul
+setx NVM_HOME "%NVM_HOME_DIR%" >nul
+setx NVM_SYMLINK "%NVM_SYMLINK_DIR%" >nul
+setx PJEOFFICE_HOME "%PJEOFFICE_DIR%" >nul
+setx FFMPEG_HOME "%PJEOFFICE_DIR%" >nul
+setx PJE_HOME "%PROJECT_DIR%" >nul
+
+echo       OK - JAVA_HOME, JRE_HOME, MAVEN_HOME, M2_HOME, NVM_HOME, NVM_SYMLINK,
+echo            PJEOFFICE_HOME, FFMPEG_HOME e PJE_HOME gravadas no perfil do usuario.
+
+REM Path do usuario: o .NET grava o Path como texto simples, entao os
+REM diretorios sao adicionados ja expandidos (sem %VAR%). So acrescenta o que
+REM ainda nao existe, sem duplicar.
+powershell -NoProfile -Command ^
+    "$novos = @('%JAVA_DIR%\bin','%MAVEN_DIR%\bin','%NVM_HOME_DIR%','%NVM_SYMLINK_DIR%');" ^
+    "$atual = [Environment]::GetEnvironmentVariable('Path','User');" ^
+    "$lista = @(); if ($atual) { $lista = @($atual -split ';' | Where-Object { $_ -ne '' }) };" ^
+    "foreach ($n in $novos) { if (-not ($lista | Where-Object { $_.TrimEnd('\') -ieq $n.TrimEnd('\') })) { $lista += $n } };" ^
+    "[Environment]::SetEnvironmentVariable('Path', ($lista -join ';'), 'User')"
+echo       OK - Path do usuario atualizado ^(Java, Maven, NVM e Node^).
+echo       Abra um novo terminal para enxergar as variaveis.
 
 echo.
 echo =========================================

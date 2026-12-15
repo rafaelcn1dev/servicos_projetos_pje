@@ -8,9 +8,9 @@ Tudo deve ficar na pasta do seu usuário (`%USERPROFILE%`), ou seja, `C:\Users\S
 
 | Ferramenta | Onde instalar | Exemplo |
 |---|---|---|
-| **Java (JDK 8)** | `%USERPROFILE%\jdk8u232-b09` | `C:\Users\rafacTJ\jdk8u232-b09` |
-| **Maven 3.6.3** | `%USERPROFILE%\apache-maven-3.6.3` | `C:\Users\rafacTJ\apache-maven-3.6.3` |
-| **JBoss EAP 7.0** | `%USERPROFILE%\jboss-eap-7.0` | `C:\Users\rafacTJ\jboss-eap-7.0` |
+| **Java (JDK 8)** | `%USERPROFILE%\jdk8u232-b09` | `C:\Users\<usuario>\jdk8u232-b09` |
+| **Maven 3.6.3** | `%USERPROFILE%\apache-maven-3.6.3` | `C:\Users\<usuario>\apache-maven-3.6.3` |
+| **JBoss EAP 7.0** | `%USERPROFILE%\jboss-eap-7.0` | `C:\Users\<usuario>\jboss-eap-7.0` |
 
 Dentro do JBoss, é necessário ter as duas instâncias configuradas:
 - `jboss-eap-7.0\standalone` → **1G** (1º grau)
