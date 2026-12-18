@@ -1,0 +1,1134 @@
+[0m[33m08:54:06,097 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-1) O parametro pje:ativar:log:acesso:autos no est configurado
+[0m[33m08:54:06,109 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-1) O parametro pje:ativar:log:acesso:autos no est configurado
+[0m[33m08:54:06,149 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-1) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[0m08:54:06,171 INFO  [br.com.infox.ibpm.jbpm.TaskInstanceHome] (default task-1) Liberando taskInstance 747.336.684 do usuário.
+[0m[33m08:54:08,927 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro pje:ativar:log:acesso:autos no est configurado
+[0m[33m08:54:08,950 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:09,140 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[0m08:54:09,648 INFO  [br.jus.cnj.pje.view.ListProcessoCompletoBetaAction] (default task-9) Geracao sincrona de PDF do processo: 0012698-48.2026.8.17.9000 solicitada em 17/12/2026 08:54:08
+[0m[33m08:54:09,649 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro pje:autosDigitais:filtro:tiposArquivosAudioVideo no est configurado
+[0m[33m08:54:09,649 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro pje:autosDigitais:filtro:tiposArquivosAudioVideo no est configurado
+[0m[33m08:54:10,031 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro pje:ativar:log:acesso:autos no est configurado
+[0m[33m08:54:10,041 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro pje:download:papeis:recaptcha no est configurado
+[0m[33m08:54:10,041 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro pje:download:papeis:recaptcha no est configurado
+[0m[33m08:54:10,075 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:10,076 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:10,084 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro pje:download:papeis:recaptcha no est configurado
+[0m[33m08:54:20,865 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:ativar:log:acesso:autos no est configurado
+[0m[33m08:54:20,887 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,887 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,891 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:download:papeis:recaptcha no est configurado
+[0m[33m08:54:20,898 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,898 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,900 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:download:papeis:recaptcha no est configurado
+[0m[33m08:54:20,904 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,904 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,906 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:download:papeis:recaptcha no est configurado
+[0m[33m08:54:20,909 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:ativar:log:acesso:autos no est configurado
+[0m[33m08:54:20,928 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:autosDigitais:filtro:tiposArquivosAudioVideo no est configurado
+[0m[33m08:54:20,928 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:autosDigitais:filtro:tiposArquivosAudioVideo no est configurado
+[0m[33m08:54:20,935 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,935 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PSE_ENABLED no est configurado
+[0m[33m08:54:20,943 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro pje:download:papeis:recaptcha no est configurado
+[0m[0m08:54:25,206 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-11) Destroying HttpSession after REST request
+[0m[0m08:54:26,937 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-6) Destroying HttpSession after REST request
+[0m[33m08:54:39,100 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-5) O parametro mni.habilitado no est configurado
+[0m[31m08:54:39,661 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoAbstract] (default task-5) Não foi possível consultar o processo pela interoperabilidade. Erro:Processo de número 00208623320158172001 não encontrado!
+[0m[33m08:54:43,894 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro mni.habilitado no est configurado
+[0m[33m08:54:44,929 WARN  [org.jboss.jca.adapters.jdbc.WrappedConnection] (default task-7) IJ030040: Closing a statement you left open, please do your own housekeeping for: java:/pjeDS: java.lang.Throwable: STACKTRACE
+	at org.jboss.jca.adapters.jdbc.WrappedConnection.registerStatement(WrappedConnection.java:2001)
+	at org.jboss.jca.adapters.jdbc.WrappedStatement.<init>(WrappedStatement.java:129)
+	at org.jboss.jca.adapters.jdbc.WrappedPreparedStatement.<init>(WrappedPreparedStatement.java:84)
+	at org.jboss.jca.adapters.jdbc.WrappedPreparedStatement.<init>(WrappedPreparedStatement.java:69)
+	at org.jboss.jca.adapters.jdbc.jdk8.WrappedPreparedStatementJDK8.<init>(WrappedPreparedStatementJDK8.java:53)
+	at org.jboss.jca.adapters.jdbc.jdk8.WrappedConnectionJDK8.wrapPreparedStatement(WrappedConnectionJDK8.java:82)
+	at org.jboss.jca.adapters.jdbc.WrappedConnection.prepareStatement(WrappedConnection.java:454)
+	at br.jus.pje.nucleo.entidades.util.SequencePooledGenerator.checkSequenceAllocationSize(SequencePooledGenerator.java:163)
+	at br.jus.pje.nucleo.entidades.util.SequencePooledGenerator.generateInc(SequencePooledGenerator.java:123)
+	at br.jus.pje.nucleo.entidades.util.SequencePooledGenerator.generate(SequencePooledGenerator.java:151)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:118)
+	at org.hibernate.jpa.event.internal.core.JpaPersistEventListener.saveWithGeneratedId(JpaPersistEventListener.java:84)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:206)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:149)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:75)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:811)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:784)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:789)
+	at org.hibernate.jpa.spi.AbstractEntityManagerImpl.persist(AbstractEntityManagerImpl.java:1181)
+	at sun.reflect.GeneratedMethodAccessor412.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.persistence.EntityManagerInvocationHandler.invoke(EntityManagerInvocationHandler.java:46)
+	at com.sun.proxy.$Proxy332.persist(Unknown Source)
+	at org.hibernate.search.jpa.impl.FullTextEntityManagerImpl.persist(FullTextEntityManagerImpl.java:142)
+	at sun.reflect.GeneratedMethodAccessor412.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.persistence.EntityManagerInvocationHandler.invoke(EntityManagerInvocationHandler.java:46)
+	at com.sun.proxy.$Proxy333.persist(Unknown Source)
+	at br.jus.cnj.pje.business.dao.BaseDAO.persist(BaseDAO.java:162)
+	at sun.reflect.GeneratedMethodAccessor3283.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+	at org.jboss.seam.intercept.RootInvocationContext.proceed(RootInvocationContext.java:32)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:56)
+	at org.jboss.seam.transaction.RollbackInterceptor.aroundInvoke(RollbackInterceptor.java:28)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.BijectionInterceptor.aroundInvoke(BijectionInterceptor.java:77)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.bpm.BusinessProcessInterceptor.aroundInvoke(BusinessProcessInterceptor.java:51)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.MethodContextInterceptor.aroundInvoke(MethodContextInterceptor.java:44)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at br.jus.cnj.pje.business.dao.interceptor.PJeDAOInterceptor.aroundInvoke(PJeDAOInterceptor.java:18)
+	at sun.reflect.GeneratedMethodAccessor270.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+	at org.jboss.seam.intercept.Interceptor.aroundInvoke(Interceptor.java:187)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:72)
+	at org.jboss.seam.intercept.RootInterceptor.invoke(RootInterceptor.java:107)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.interceptInvocation(JavaBeanInterceptor.java:185)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.invoke(JavaBeanInterceptor.java:103)
+	at br.jus.cnj.pje.business.dao.ProcessoDAO_$$_javassist_seam_412.persist(ProcessoDAO_$$_javassist_seam_412.java)
+	at br.jus.cnj.pje.nucleo.manager.BaseManager.persist(BaseManager.java:77)
+	at sun.reflect.GeneratedMethodAccessor4225.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+	at org.jboss.seam.intercept.RootInvocationContext.proceed(RootInvocationContext.java:32)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:56)
+	at org.jboss.seam.transaction.RollbackInterceptor.aroundInvoke(RollbackInterceptor.java:28)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.BijectionInterceptor.aroundInvoke(BijectionInterceptor.java:77)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.bpm.BusinessProcessInterceptor.aroundInvoke(BusinessProcessInterceptor.java:51)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.transaction.TransactionInterceptor$1.work(TransactionInterceptor.java:97)
+	at org.jboss.seam.util.Work.workInTransaction(Work.java:61)
+	at org.jboss.seam.transaction.TransactionInterceptor.aroundInvoke(TransactionInterceptor.java:91)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.MethodContextInterceptor.aroundInvoke(MethodContextInterceptor.java:44)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.intercept.RootInterceptor.invoke(RootInterceptor.java:107)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.interceptInvocation(JavaBeanInterceptor.java:185)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.invoke(JavaBeanInterceptor.java:103)
+	at br.jus.cnj.pje.nucleo.manager.ProcessoManager_$$_javassist_seam_196.persist(ProcessoManager_$$_javassist_seam_196.java)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.criarProcesso(IntercomunicacaoService.java:1370)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.protocolarProcesso(IntercomunicacaoService.java:708)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.entregarManifestacaoProcessual(IntercomunicacaoService.java:363)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+	at org.jboss.seam.intercept.RootInvocationContext.proceed(RootInvocationContext.java:32)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:56)
+	at org.jboss.seam.transaction.RollbackInterceptor.aroundInvoke(RollbackInterceptor.java:28)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.BijectionInterceptor.aroundInvoke(BijectionInterceptor.java:77)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.bpm.BusinessProcessInterceptor.aroundInvoke(BusinessProcessInterceptor.java:51)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.MethodContextInterceptor.aroundInvoke(MethodContextInterceptor.java:44)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.intercept.RootInterceptor.invoke(RootInterceptor.java:107)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.interceptInvocation(JavaBeanInterceptor.java:185)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.invoke(JavaBeanInterceptor.java:103)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService_$$_javassist_seam_460.entregarManifestacaoProcessual(IntercomunicacaoService_$$_javassist_seam_460.java)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoAbstract.entregarManifestacaoProcessual(IntercomunicacaoAbstract.java:193)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoSoapImpl.entregarManifestacaoProcessual(IntercomunicacaoSoapImpl.java:62)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.as.ee.component.ManagedReferenceMethodInterceptor.processInvocation(ManagedReferenceMethodInterceptor.java:52)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ee.concurrent.ConcurrentContextInterceptor.processInvocation(ConcurrentContextInterceptor.java:45)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.InitialInterceptor.processInvocation(InitialInterceptor.java:40)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee.component.interceptors.ComponentDispatcherInterceptor.processInvocation(ComponentDispatcherInterceptor.java:52)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.webservices.deployers.WSComponentInstanceAssociationInterceptor.processInvocation(WSComponentInstanceAssociationInterceptor.java:56)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.InterceptorContext.run(InterceptorContext.java:438)
+	at org.wildfly.security.manager.WildFlySecurityManager.doChecked(WildFlySecurityManager.java:609)
+	at org.jboss.invocation.AccessCheckingInterceptor.processInvocation(AccessCheckingInterceptor.java:57)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee.component.ViewService$View.invoke(ViewService.java:198)
+	at org.jboss.as.webservices.invocation.AbstractInvocationHandler.invokeInternal(AbstractInvocationHandler.java:161)
+	at org.jboss.as.webservices.invocation.AbstractInvocationHandler.lambda$invoke$0(AbstractInvocationHandler.java:116)
+	at org.jboss.as.webservices.security.SecurityDomainContextImpl.runAs(SecurityDomainContextImpl.java:124)
+	at org.jboss.as.webservices.invocation.AbstractInvocationHandler.invoke(AbstractInvocationHandler.java:115)
+	at org.jboss.wsf.stack.cxf.JBossWSInvoker.performInvocation(JBossWSInvoker.java:169)
+	at org.apache.cxf.service.invoker.AbstractInvoker.invoke(AbstractInvoker.java:96)
+	at org.apache.cxf.jaxws.AbstractJAXWSMethodInvoker.invoke(AbstractJAXWSMethodInvoker.java:232)
+	at org.apache.cxf.jaxws.JAXWSMethodInvoker.invoke(JAXWSMethodInvoker.java:85)
+	at org.jboss.wsf.stack.cxf.JBossWSInvoker.invoke(JBossWSInvoker.java:145)
+	at org.apache.cxf.interceptor.ServiceInvokerInterceptor$1.run(ServiceInvokerInterceptor.java:59)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at org.apache.cxf.interceptor.ServiceInvokerInterceptor$2.run(ServiceInvokerInterceptor.java:126)
+	at org.apache.cxf.workqueue.SynchronousExecutor.execute(SynchronousExecutor.java:37)
+	at org.apache.cxf.interceptor.ServiceInvokerInterceptor.handleMessage(ServiceInvokerInterceptor.java:131)
+	at org.apache.cxf.phase.PhaseInterceptorChain.doIntercept(PhaseInterceptorChain.java:308)
+	at org.apache.cxf.transport.ChainInitiationObserver.onMessage(ChainInitiationObserver.java:121)
+	at org.apache.cxf.transport.http.AbstractHTTPDestination.invoke(AbstractHTTPDestination.java:263)
+	at org.jboss.wsf.stack.cxf.RequestHandlerImpl.handleHttpRequest(RequestHandlerImpl.java:109)
+	at org.jboss.wsf.stack.cxf.transport.ServletHelper.callRequestHandler(ServletHelper.java:134)
+	at org.jboss.wsf.stack.cxf.CXFServletExt.invoke(CXFServletExt.java:88)
+	at org.apache.cxf.transport.servlet.AbstractHTTPServlet.handleRequest(AbstractHTTPServlet.java:299)
+	at org.apache.cxf.transport.servlet.AbstractHTTPServlet.doPost(AbstractHTTPServlet.java:218)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:707)
+	at org.jboss.wsf.stack.cxf.CXFServletExt.service(CXFServletExt.java:136)
+	at org.jboss.wsf.spi.deployment.WSFServlet.service(WSFServlet.java:140)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:790)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:85)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at io.undertow.websockets.jsr.JsrWebSocketFilter.doFilter(JsrWebSocketFilter.java:130)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at br.jus.cnj.pje.integracao.pje2.LocalNetworkPolicyFilter.doFilter(LocalNetworkPolicyFilter.java:39)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at br.jus.cnj.pje.integracao.pje2.LogFilter.doFilter(LogFilter.java:57)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:83)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.web.IdentityFilter.doFilter(IdentityFilter.java:40)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.web.LoggingFilter.doFilter(LoggingFilter.java:60)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.web.ExceptionFilter.doFilter(ExceptionFilter.java:64)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.web.RedirectFilter.doFilter(RedirectFilter.java:45)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.ajax4jsf.webapp.BaseXMLFilter.doXmlFilter(BaseXMLFilter.java:203)
+	at org.ajax4jsf.webapp.BaseFilter.handleRequest(BaseFilter.java:290)
+	at org.ajax4jsf.webapp.BaseFilter.processUploadsAndHandleRequest(BaseFilter.java:388)
+	at org.ajax4jsf.webapp.BaseFilter.doFilter(BaseFilter.java:515)
+	at org.jboss.seam.web.Ajax4jsfFilter.doFilter(Ajax4jsfFilter.java:56)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter.doFilter(SeamFilter.java:158)
+	at br.jus.cnj.pje.nucleo.PjeFilter.doFilter(PjeFilter.java:38)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at br.jus.tjpe.pje.profiler.ProfilerFilter.doFilter(ProfilerFilter.java:19)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at org.wildfly.extension.undertow.security.SecurityContextAssociationHandler.handleRequest(SecurityContextAssociationHandler.java:78)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:131)
+	at io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.security.handlers.AuthenticationConstraintHandler.handleRequest(AuthenticationConstraintHandler.java:53)
+	at io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.servlet.handlers.security.ServletSecurityConstraintHandler.handleRequest(ServletSecurityConstraintHandler.java:59)
+	at io.undertow.security.handlers.AuthenticationMechanismsHandler.handleRequest(AuthenticationMechanismsHandler.java:60)
+	at io.undertow.servlet.handlers.security.CachedAuthenticatedSessionHandler.handleRequest(CachedAuthenticatedSessionHandler.java:77)
+	at io.undertow.security.handlers.NotificationReceiverHandler.handleRequest(NotificationReceiverHandler.java:50)
+	at io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow.security.jacc.JACCContextIdHandler.handleRequest(JACCContextIdHandler.java:61)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow.deployment.GlobalRequestControllerHandler.handleRequest(GlobalRequestControllerHandler.java:68)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:292)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:81)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:138)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:135)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at org.wildfly.extension.undertow.security.SecurityContextThreadSetupAction.lambda$create$0(SecurityContextThreadSetupAction.java:105)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:272)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:81)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:104)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:326)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:812)
+	at datadog.trace.instrumentation.undertow.UndertowRunnableWrapper.run(UndertowRunnableWrapper.java:27)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+[0m[33m08:54:44,943 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:44,965 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:44,965 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:44,965 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:44,965 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:44,965 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:44,965 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:44,966 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:44,966 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:44,966 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:44,983 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:45,017 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:45,022 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:45,022 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:45,022 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:45,023 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:45,023 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:45,023 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:45,023 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:45,023 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:45,023 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:45,027 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:45,365 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:45,370 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:45,374 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:45,843 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:45,848 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:45,851 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:45,996 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,001 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,007 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,072 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,077 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,082 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,151 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,156 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,160 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,370 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,374 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:46,374 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:46,374 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,375 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,375 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:46,375 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,375 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,375 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,375 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,379 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,492 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,496 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0018928PE
+[0m[0m08:54:46,496 INFO  [stdout] (default task-7) DT_NASCIMENTO: 25021977
+[0m[0m08:54:46,496 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,496 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,496 INFO  [stdout] (default task-7) CPF: 03102749402
+[0m[0m08:54:46,497 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,497 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,497 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,497 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,501 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,579 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - jjfs@tjpe.gov.br
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) DT_NASCIMENTO: 13091969
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) RG: 000000003383562
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) CPF: 57534632404
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 031678900841
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) SECAO: 0259
+[0m[0m08:54:46,585 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,594 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,594 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 8641674 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,599 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - jjfs@tjpe.gov.br
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) DT_NASCIMENTO: 13091969
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) RG: 000000003383562
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) CPF: 57534632404
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 031678900841
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) SECAO: 0259
+[0m[0m08:54:46,604 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,605 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,605 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 8649474 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,611 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,616 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0036510PE
+[0m[0m08:54:46,616 INFO  [stdout] (default task-7) DT_NASCIMENTO: 20091987
+[0m[0m08:54:46,616 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,617 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,617 INFO  [stdout] (default task-7) CPF: 07388832475
+[0m[0m08:54:46,617 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,617 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,617 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,617 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,622 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,645 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,663 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0036510PE
+[0m[0m08:54:46,663 INFO  [stdout] (default task-7) DT_NASCIMENTO: 20091987
+[0m[0m08:54:46,663 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,663 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,664 INFO  [stdout] (default task-7) CPF: 07388832475
+[0m[0m08:54:46,664 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,664 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,664 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,664 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,665 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,725 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,729 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - jjfs@tjpe.gov.br
+[0m[0m08:54:46,729 INFO  [stdout] (default task-7) DT_NASCIMENTO: 13091969
+[0m[0m08:54:46,729 INFO  [stdout] (default task-7) RG: 000000003383562
+[0m[0m08:54:46,729 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,729 INFO  [stdout] (default task-7) CPF: 57534632404
+[0m[0m08:54:46,729 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,729 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 031678900841
+[0m[0m08:54:46,730 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:46,730 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,730 INFO  [stdout] (default task-7) SECAO: 0259
+[0m[0m08:54:46,730 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,730 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,731 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 8759677 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,737 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,740 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - jjfs@tjpe.gov.br
+[0m[0m08:54:46,740 INFO  [stdout] (default task-7) DT_NASCIMENTO: 13091969
+[0m[0m08:54:46,740 INFO  [stdout] (default task-7) RG: 000000003383562
+[0m[0m08:54:46,740 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,740 INFO  [stdout] (default task-7) CPF: 57534632404
+[0m[0m08:54:46,740 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,741 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 031678900841
+[0m[0m08:54:46,741 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:46,741 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,741 INFO  [stdout] (default task-7) SECAO: 0259
+[0m[0m08:54:46,741 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[0m08:54:46,744 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - so@tjpe.gov.br
+[0m[0m08:54:46,744 INFO  [stdout] (default task-7) DT_NASCIMENTO: 02011974
+[0m[0m08:54:46,744 INFO  [stdout] (default task-7) RG: 000000004137116
+[0m[0m08:54:46,744 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,744 INFO  [stdout] (default task-7) CPF: 99856700434
+[0m[0m08:54:46,744 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,745 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 044436220809
+[0m[0m08:54:46,745 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 007
+[0m[0m08:54:46,745 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SSPPE
+[0m[0m08:54:46,745 INFO  [stdout] (default task-7) SECAO: 0331
+[0m[0m08:54:46,745 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,748 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,749 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 8856320 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,756 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - dtmf@tjpe.gov.br
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) DT_NASCIMENTO: 05041983
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) RG: 000000005786505
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) CPF: 03926880422
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 063082600884
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 007
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) SECAO: 0198
+[0m[0m08:54:46,761 INFO  [stdout] (default task-7) MUNICIPIO: RecifePE
+[0m[33m08:54:46,765 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,780 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - so@tjpe.gov.br
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) DT_NASCIMENTO: 02011974
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) RG: 000000004137116
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) CPF: 99856700434
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 044436220809
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 007
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SSPPE
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) SECAO: 0331
+[0m[0m08:54:46,785 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[0m08:54:46,788 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - jjfs@tjpe.gov.br
+[0m[0m08:54:46,788 INFO  [stdout] (default task-7) DT_NASCIMENTO: 13091969
+[0m[0m08:54:46,788 INFO  [stdout] (default task-7) RG: 000000003383562
+[0m[0m08:54:46,788 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,789 INFO  [stdout] (default task-7) CPF: 57534632404
+[0m[0m08:54:46,789 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,789 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 031678900841
+[0m[0m08:54:46,789 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:46,789 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,789 INFO  [stdout] (default task-7) SECAO: 0259
+[0m[0m08:54:46,789 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,789 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,790 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 8947220 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,795 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,799 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - so@tjpe.gov.br
+[0m[0m08:54:46,799 INFO  [stdout] (default task-7) DT_NASCIMENTO: 02011974
+[0m[0m08:54:46,799 INFO  [stdout] (default task-7) RG: 000000004137116
+[0m[0m08:54:46,799 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,799 INFO  [stdout] (default task-7) CPF: 99856700434
+[0m[0m08:54:46,799 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,799 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 044436220809
+[0m[0m08:54:46,800 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 007
+[0m[0m08:54:46,800 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SSPPE
+[0m[0m08:54:46,800 INFO  [stdout] (default task-7) SECAO: 0331
+[0m[0m08:54:46,800 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[0m08:54:46,803 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - jjfs@tjpe.gov.br
+[0m[0m08:54:46,803 INFO  [stdout] (default task-7) DT_NASCIMENTO: 13091969
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) RG: 000000003383562
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) CPF: 57534632404
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 031678900841
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) SECAO: 0259
+[0m[0m08:54:46,804 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,804 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,805 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 8957516 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,810 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - so@tjpe.gov.br
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) DT_NASCIMENTO: 02011974
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) RG: 000000004137116
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) CPF: 99856700434
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 044436220809
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 007
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SSPPE
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) SECAO: 0331
+[0m[0m08:54:46,814 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,815 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,815 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 8994279 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,820 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - tpbj@tjpe.gov.br
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) DT_NASCIMENTO: 31071971
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) RG: 000000002556371
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) CPF: 66670993404
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 038573530892
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 008
+[0m[0m08:54:46,824 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SSPPE
+[0m[0m08:54:46,825 INFO  [stdout] (default task-7) SECAO: 0143
+[0m[0m08:54:46,825 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - jjfs@tjpe.gov.br
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) DT_NASCIMENTO: 13091969
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) RG: 000000003383562
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) CPF: 57534632404
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 031678900841
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) SECAO: 0259
+[0m[0m08:54:46,831 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:46,832 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:46,832 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService] (default task-7) O documento de origem (PD) 9010563 não teve o criador cadastrado. Criador estava nulo
+[0m[33m08:54:46,839 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0036510PE
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) DT_NASCIMENTO: 20091987
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) CPF: 07388832475
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,842 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,843 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,849 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0036510PE
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) DT_NASCIMENTO: 20091987
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) CPF: 07388832475
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:46,852 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:46,853 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,929 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - lpgsr@tjpe.gov.br
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19051983
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) RG: 000000005886693
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) CPF: 03757505417
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) NIS: 20068554413
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 058816220841
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 101
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) SECAO: 0351
+[0m[0m08:54:46,933 INFO  [stdout] (default task-7) MUNICIPIO: JaboataoPE
+[0m[33m08:54:46,937 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:46,955 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - vos@tjpe.gov.br
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) DT_NASCIMENTO: 10051972
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) CPF: 88768724420
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 039610170892
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 008
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) SECAO: 0140
+[0m[0m08:54:46,958 INFO  [stdout] (default task-7) MUNICIPIO: RecifePE
+[0m[33m08:54:46,962 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,037 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - MJAV@tjpe.gov.br
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) DT_NASCIMENTO: 28081978
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) RG: 000000725084743
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) CPF: 03439688437
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 054519000841
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) SECAO: 0117
+[0m[0m08:54:47,041 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:47,045 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,066 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - MJAV@tjpe.gov.br
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) DT_NASCIMENTO: 28081978
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) RG: 000000725084743
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) CPF: 03439688437
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 054519000841
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) SECAO: 0117
+[0m[0m08:54:47,069 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:47,070 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,141 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - MJAV@tjpe.gov.br
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) DT_NASCIMENTO: 28081978
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) RG: 000000725084743
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) CPF: 03439688437
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 054519000841
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) SECAO: 0117
+[0m[0m08:54:47,144 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:47,145 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,151 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - MJAV@tjpe.gov.br
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) DT_NASCIMENTO: 28081978
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) RG: 000000725084743
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) CPF: 03439688437
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 054519000841
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 149
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) SECAO: 0117
+[0m[0m08:54:47,154 INFO  [stdout] (default task-7) MUNICIPIO: RECIFEPE
+[0m[33m08:54:47,155 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,221 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,225 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,229 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,237 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,240 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,241 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,310 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,313 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,313 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,314 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,314 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,314 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,314 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,314 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,314 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,314 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,315 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,466 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,469 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,470 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,565 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,569 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,570 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,692 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,695 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,695 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,695 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,695 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,695 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,695 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,695 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,696 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,696 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,696 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,763 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,766 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,767 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:47,916 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:47,919 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:47,919 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:47,919 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:47,919 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:47,919 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:47,919 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:47,920 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:47,920 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:47,920 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:47,920 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,044 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,047 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:48,047 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:48,048 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,048 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,048 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:48,048 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,048 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,048 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,048 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,049 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,130 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,134 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,135 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,227 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 001784APE
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) DT_NASCIMENTO: 24031989
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) CPF: 03506621505
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,230 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,231 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,345 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,348 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,349 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,353 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,360 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,363 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,364 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,442 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,446 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,447 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,570 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,573 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,574 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,669 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,673 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,674 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,782 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,785 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,786 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,787 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,867 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,871 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,872 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:48,960 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:48,963 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:48,964 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:49,105 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) 2.16.76.1.4.2.1.1 - 0012809MS
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19081977
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) RG: 000000000000000
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) CPF: 66192242100
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) NIS: 00000000000
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 000000000000
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 000
+[0m[0m08:54:49,109 INFO  [stdout] (default task-7) SECAO: 0000
+[0m[33m08:54:49,110 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:49,241 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) 1.3.6.1.4.1.311.20.2.3 - lpgsr@tjpe.gov.br
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) DT_NASCIMENTO: 19051983
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) RG: 000000005886693
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) INSS: 000000000000
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) CPF: 03757505417
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) NIS: 20068554413
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) TITULO_DE_ELEITOR: 058816220841
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) ZONA_ELEITORAL: 101
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) ORGAO_EXPEDIDOR: SDSPE
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) SECAO: 0351
+[0m[0m08:54:49,245 INFO  [stdout] (default task-7) MUNICIPIO: JaboataoPE
+[0m[33m08:54:49,246 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[33m08:54:49,252 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro pje:tipoDocumentoSEEU no est configurado
+[0m[31m08:54:49,256 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoAbstract] (default task-7) A entrega do processo 00208623320158172001 falhou
+[0m[31m08:54:49,256 ERROR [br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoAbstract] (default task-7) 
+Data/Hora: 17-12-2026 08:54:49
+ | Host: pje-2g-isolado-0.pje-2g-isolado.tjpe-producao-pje.svc.cluster.local
+ | URL: 
+ | Login: 99988877714
+ | Nome do usurio: Usuário da Remessa
+ | Perfil: TJPE / Servidor Remessa Processo
+ |  Falha ao obter os dados do certificado do documento, erro 
+Data/Hora: 17-12-2026 08:54:49
+ | Host: pje-2g-isolado-0.pje-2g-isolado.tjpe-producao-pje.svc.cluster.local
+ | URL: 
+ | Login: 99988877714
+ | Nome do usurio: Usuário da Remessa
+ | Perfil: TJPE / Servidor Remessa Processo
+ |  Empty input: br.com.infox.exceptions.NegocioException: 
+Data/Hora: 17-12-2026 08:54:49
+ | Host: pje-2g-isolado-0.pje-2g-isolado.tjpe-producao-pje.svc.cluster.local
+ | URL: 
+ | Login: 99988877714
+ | Nome do usurio: Usuário da Remessa
+ | Perfil: TJPE / Servidor Remessa Processo
+ |  Falha ao obter os dados do certificado do documento, erro 
+Data/Hora: 17-12-2026 08:54:49
+ | Host: pje-2g-isolado-0.pje-2g-isolado.tjpe-producao-pje.svc.cluster.local
+ | URL: 
+ | Login: 99988877714
+ | Nome do usurio: Usuário da Remessa
+ | Perfil: TJPE / Servidor Remessa Processo
+ |  Empty input
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoBinConverter.obterCertificadoDigital(DocumentoProcessualParaProcessoDocumentoBinConverter.java:939)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoBinConverter.processarNovoProcessoDocumentoBinPessoaAssinatura(DocumentoProcessualParaProcessoDocumentoBinConverter.java:616)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoBinConverter.obterColecaoSignatarios(DocumentoProcessualParaProcessoDocumentoBinConverter.java:484)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoBinConverter.converter(DocumentoProcessualParaProcessoDocumentoBinConverter.java:132)
+	at sun.reflect.GeneratedMethodAccessor7208.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+	at org.jboss.seam.intercept.RootInvocationContext.proceed(RootInvocationContext.java:32)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:56)
+	at org.jboss.seam.transaction.RollbackInterceptor.aroundInvoke(RollbackInterceptor.java:28)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.BijectionInterceptor.aroundInvoke(BijectionInterceptor.java:77)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.bpm.BusinessProcessInterceptor.aroundInvoke(BusinessProcessInterceptor.java:51)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.MethodContextInterceptor.aroundInvoke(MethodContextInterceptor.java:44)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.intercept.RootInterceptor.invoke(RootInterceptor.java:107)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.interceptInvocation(JavaBeanInterceptor.java:185)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.invoke(JavaBeanInterceptor.java:103)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoBinConverter_$$_javassist_seam_468.converter(DocumentoProcessualParaProcessoDocumentoBinConverter_$$_javassist_seam_468.java)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoConverter.obterProcessoDocumentoBin(DocumentoProcessualParaProcessoDocumentoConverter.java:378)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoConverter.converter(DocumentoProcessualParaProcessoDocumentoConverter.java:138)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoConverter.converter(DocumentoProcessualParaProcessoDocumentoConverter.java:103)
+	at sun.reflect.GeneratedMethodAccessor7205.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+	at org.jboss.seam.intercept.RootInvocationContext.proceed(RootInvocationContext.java:32)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:56)
+	at org.jboss.seam.transaction.RollbackInterceptor.aroundInvoke(RollbackInterceptor.java:28)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.BijectionInterceptor.aroundInvoke(BijectionInterceptor.java:77)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.bpm.BusinessProcessInterceptor.aroundInvoke(BusinessProcessInterceptor.java:51)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.MethodContextInterceptor.aroundInvoke(MethodContextInterceptor.java:44)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.intercept.RootInterceptor.invoke(RootInterceptor.java:107)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.interceptInvocation(JavaBeanInterceptor.java:185)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.invoke(JavaBeanInterceptor.java:103)
+	at br.jus.cnj.pje.intercomunicacao.v222.converter.DocumentoProcessualParaProcessoDocumentoConverter_$$_javassist_seam_467.converter(DocumentoProcessualParaProcessoDocumentoConverter_$$_javassist_seam_467.java)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.carregarDocumentoProcessual(IntercomunicacaoService.java:2881)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.carregarColecaoDocumentoProcessual(IntercomunicacaoService.java:2849)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.carregarDocumentoProcessual(IntercomunicacaoService.java:2927)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.carregarColecaoDocumentoProcessual(IntercomunicacaoService.java:2849)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.criarProcesso(IntercomunicacaoService.java:1372)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.protocolarProcesso(IntercomunicacaoService.java:708)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService.entregarManifestacaoProcessual(IntercomunicacaoService.java:363)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+	at org.jboss.seam.intercept.RootInvocationContext.proceed(RootInvocationContext.java:32)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:56)
+	at org.jboss.seam.transaction.RollbackInterceptor.aroundInvoke(RollbackInterceptor.java:28)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.BijectionInterceptor.aroundInvoke(BijectionInterceptor.java:77)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.bpm.BusinessProcessInterceptor.aroundInvoke(BusinessProcessInterceptor.java:51)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.core.MethodContextInterceptor.aroundInvoke(MethodContextInterceptor.java:44)
+	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+	at org.jboss.seam.intercept.RootInterceptor.invoke(RootInterceptor.java:107)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.interceptInvocation(JavaBeanInterceptor.java:185)
+	at org.jboss.seam.intercept.JavaBeanInterceptor.invoke(JavaBeanInterceptor.java:103)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoService_$$_javassist_seam_460.entregarManifestacaoProcessual(IntercomunicacaoService_$$_javassist_seam_460.java)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoAbstract.entregarManifestacaoProcessual(IntercomunicacaoAbstract.java:193)
+	at br.jus.cnj.pje.intercomunicacao.v222.servico.IntercomunicacaoSoapImpl.entregarManifestacaoProcessual(IntercomunicacaoSoapImpl.java:62)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.jboss.as.ee.component.ManagedReferenceMethodInterceptor.processInvocation(ManagedReferenceMethodInterceptor.java:52)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.ee.concurrent.ConcurrentContextInterceptor.processInvocation(ConcurrentContextInterceptor.java:45)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.InitialInterceptor.processInvocation(InitialInterceptor.java:40)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee.component.interceptors.ComponentDispatcherInterceptor.processInvocation(ComponentDispatcherInterceptor.java:52)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.as.webservices.deployers.WSComponentInstanceAssociationInterceptor.processInvocation(WSComponentInstanceAssociationInterceptor.java:56)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.InterceptorContext.run(InterceptorContext.java:438)
+	at org.wildfly.security.manager.WildFlySecurityManager.doChecked(WildFlySecurityManager.java:609)
+	at org.jboss.invocation.AccessCheckingInterceptor.processInvocation(AccessCheckingInterceptor.java:57)
+	at org.jboss.invocation.InterceptorContext.proceed(InterceptorContext.java:422)
+	at org.jboss.invocation.ChainedInterceptor.processInvocation(ChainedInterceptor.java:53)
+	at org.jboss.as.ee.component.ViewService$View.invoke(ViewService.java:198)
+	at org.jboss.as.webservices.invocation.AbstractInvocationHandler.invokeInternal(AbstractInvocationHandler.java:161)
+	at org.jboss.as.webservices.invocation.AbstractInvocationHandler.lambda$invoke$0(AbstractInvocationHandler.java:116)
+	at org.jboss.as.webservices.security.SecurityDomainContextImpl.runAs(SecurityDomainContextImpl.java:124)
+	at org.jboss.as.webservices.invocation.AbstractInvocationHandler.invoke(AbstractInvocationHandler.java:115)
+	at org.jboss.wsf.stack.cxf.JBossWSInvoker.performInvocation(JBossWSInvoker.java:169)
+	at org.apache.cxf.service.invoker.AbstractInvoker.invoke(AbstractInvoker.java:96)
+	at org.apache.cxf.jaxws.AbstractJAXWSMethodInvoker.invoke(AbstractJAXWSMethodInvoker.java:232)
+	at org.apache.cxf.jaxws.JAXWSMethodInvoker.invoke(JAXWSMethodInvoker.java:85)
+	at org.jboss.wsf.stack.cxf.JBossWSInvoker.invoke(JBossWSInvoker.java:145)
+	at org.apache.cxf.interceptor.ServiceInvokerInterceptor$1.run(ServiceInvokerInterceptor.java:59)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at org.apache.cxf.interceptor.ServiceInvokerInterceptor$2.run(ServiceInvokerInterceptor.java:126)
+	at org.apache.cxf.workqueue.SynchronousExecutor.execute(SynchronousExecutor.java:37)
+	at org.apache.cxf.interceptor.ServiceInvokerInterceptor.handleMessage(ServiceInvokerInterceptor.java:131)
+	at org.apache.cxf.phase.PhaseInterceptorChain.doIntercept(PhaseInterceptorChain.java:308)
+	at org.apache.cxf.transport.ChainInitiationObserver.onMessage(ChainInitiationObserver.java:121)
+	at org.apache.cxf.transport.http.AbstractHTTPDestination.invoke(AbstractHTTPDestination.java:263)
+	at org.jboss.wsf.stack.cxf.RequestHandlerImpl.handleHttpRequest(RequestHandlerImpl.java:109)
+	at org.jboss.wsf.stack.cxf.transport.ServletHelper.callRequestHandler(ServletHelper.java:134)
+	at org.jboss.wsf.stack.cxf.CXFServletExt.invoke(CXFServletExt.java:88)
+	at org.apache.cxf.transport.servlet.AbstractHTTPServlet.handleRequest(AbstractHTTPServlet.java:299)
+	at org.apache.cxf.transport.servlet.AbstractHTTPServlet.doPost(AbstractHTTPServlet.java:218)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:707)
+	at org.jboss.wsf.stack.cxf.CXFServletExt.service(CXFServletExt.java:136)
+	at org.jboss.wsf.spi.deployment.WSFServlet.service(WSFServlet.java:140)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:790)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:85)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at io.undertow.websockets.jsr.JsrWebSocketFilter.doFilter(JsrWebSocketFilter.java:130)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at br.jus.cnj.pje.integracao.pje2.LocalNetworkPolicyFilter.doFilter(LocalNetworkPolicyFilter.java:39)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at br.jus.cnj.pje.integracao.pje2.LogFilter.doFilter(LogFilter.java:57)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:83)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.web.IdentityFilter.doFilter(IdentityFilter.java:40)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.web.LoggingFilter.doFilter(LoggingFilter.java:60)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.web.ExceptionFilter.doFilter(ExceptionFilter.java:64)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.web.RedirectFilter.doFilter(RedirectFilter.java:45)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.ajax4jsf.webapp.BaseXMLFilter.doXmlFilter(BaseXMLFilter.java:203)
+	at org.ajax4jsf.webapp.BaseFilter.handleRequest(BaseFilter.java:290)
+	at org.ajax4jsf.webapp.BaseFilter.processUploadsAndHandleRequest(BaseFilter.java:388)
+	at org.ajax4jsf.webapp.BaseFilter.doFilter(BaseFilter.java:515)
+	at org.jboss.seam.web.Ajax4jsfFilter.doFilter(Ajax4jsfFilter.java:56)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+	at org.jboss.seam.servlet.SeamFilter.doFilter(SeamFilter.java:158)
+	at br.jus.cnj.pje.nucleo.PjeFilter.doFilter(PjeFilter.java:38)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at br.jus.tjpe.pje.profiler.ProfilerFilter.doFilter(ProfilerFilter.java:19)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at org.wildfly.extension.undertow.security.SecurityContextAssociationHandler.handleRequest(SecurityContextAssociationHandler.java:78)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:131)
+	at io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.security.handlers.AuthenticationConstraintHandler.handleRequest(AuthenticationConstraintHandler.java:53)
+	at io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.servlet.handlers.security.ServletSecurityConstraintHandler.handleRequest(ServletSecurityConstraintHandler.java:59)
+	at io.undertow.security.handlers.AuthenticationMechanismsHandler.handleRequest(AuthenticationMechanismsHandler.java:60)
+	at io.undertow.servlet.handlers.security.CachedAuthenticatedSessionHandler.handleRequest(CachedAuthenticatedSessionHandler.java:77)
+	at io.undertow.security.handlers.NotificationReceiverHandler.handleRequest(NotificationReceiverHandler.java:50)
+	at io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow.security.jacc.JACCContextIdHandler.handleRequest(JACCContextIdHandler.java:61)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.wildfly.extension.undertow.deployment.GlobalRequestControllerHandler.handleRequest(GlobalRequestControllerHandler.java:68)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:292)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:81)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:138)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:135)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at org.wildfly.extension.undertow.security.SecurityContextThreadSetupAction.lambda$create$0(SecurityContextThreadSetupAction.java:105)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:272)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:81)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:104)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:326)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:812)
+	at datadog.trace.instrumentation.undertow.UndertowRunnableWrapper.run(UndertowRunnableWrapper.java:27)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+[0m[0m08:54:56,897 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-12) Destroying HttpSession after REST request
+[0m[33m08:55:10,951 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-7) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[0m08:55:25,207 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-15) Destroying HttpSession after REST request
+[0m[0m08:55:26,918 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-11) Destroying HttpSession after REST request
+[0m[0m08:55:56,897 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-3) Destroying HttpSession after REST request

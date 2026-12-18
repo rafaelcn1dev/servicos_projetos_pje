@@ -1,0 +1,33 @@
+{
+    "files.watcherExclude": {
+        "**/.git/objects/**": true,
+        "**/.git/subtree-cache/**": true,
+        "**/.git/lost-found/**": true,
+        "**/node_modules/**": true,
+        "**/target/**": true,
+        "**/overlays/**": true,
+        "**/.kiro/tmp/**": true,
+        "**/.kiro/docs/**": true,
+        "**/.idea/**": true
+    },
+    "search.exclude": {
+        "**/target": true,
+        "**/overlays": true,
+        "**/node_modules": true,
+        "**/.kiro/tmp": true,
+        "**/.kiro/docs": true,
+        "**/*.jar": true,
+        "**/*.zip": true
+    },
+    "git.openRepositoryInParentFolders": "never",
+    "git.autofetch": false,
+    "java.import.exclusions": [
+        "**/node_modules/**",
+        "**/.metadata/**",
+        "**/archetype-resources/**",
+        "**/META-INF/maven/**",
+        "**/overlays/**",
+        "**/.kiro/**"
+    ],
+    "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx2G -Xms100m -Xlog:disable"
+}

@@ -1,0 +1,747 @@
+[0m[33m08:54:00,278 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALB=8JIxan32X9fOOIe1cyj03JoOLFmtyhz0S33drOschSskalByFq7vr3WmkLqk9RnaCRelGptk0FWSx9fMUN3IWvpfkOXQFp8r1GcKQLWYbucjscR9zto/2veFfo3l; Expires=Thu, 24 Dec 2026 11:54:00 GMT; Path=/". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:00 GMT
+[0m[33m08:54:00,278 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALBCORS=8JIxan32X9fOOIe1cyj03JoOLFmtyhz0S33drOschSskalByFq7vr3WmkLqk9RnaCRelGptk0FWSx9fMUN3IWvpfkOXQFp8r1GcKQLWYbucjscR9zto/2veFfo3l; Expires=Thu, 24 Dec 2026 11:54:00 GMT; Path=/; SameSite=None; Secure". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:00 GMT
+[0m[33m08:54:00,284 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALB=mUJ/LKrDHXzRoEvYI0O8uX1G20fhbXU0KH3kfF6/lD9fw0l3eZlUZ23K4x48m5YK+EjPtJ/Nuqe5qxnQ3dVCTR82kM1qOF5UJ4I9nxaDQXifujEY0bRKGOQ30oq2; Expires=Thu, 24 Dec 2026 11:54:00 GMT; Path=/". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:00 GMT
+[0m[33m08:54:00,285 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALBCORS=mUJ/LKrDHXzRoEvYI0O8uX1G20fhbXU0KH3kfF6/lD9fw0l3eZlUZ23K4x48m5YK+EjPtJ/Nuqe5qxnQ3dVCTR82kM1qOF5UJ4I9nxaDQXifujEY0bRKGOQ30oq2; Expires=Thu, 24 Dec 2026 11:54:00 GMT; Path=/; SameSite=None; Secure". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:00 GMT
+[0m[33m08:54:01,169 WARN  [org.jboss.jca.core.connectionmanager.listener.TxConnectionListener] (JbpmJobExecutor@10.4.54.212:1) IJ000305: Connection error occured: org.jboss.jca.core.connectionmanager.listener.TxConnectionListener@6c3e6344[state=NORMAL managed connection=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@5b76aefb connection handles=0 lastReturned=1797507977767 lastValidated=1797496277536 lastCheckedOut=1797507976137 trackByTx=false pool=org.jboss.jca.core.connectionmanager.pool.strategy.OnePool@77547bc1 mcp=SemaphoreConcurrentLinkedQueueManagedConnectionPool@7f08450d[pool=pjeDS] xaResource=XAResourceWrapperImpl@261847dd[xaResource=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@5b76aefb pad=false overrideRmValue=null productName=PostgreSQL productVersion=14.24 jndiName=java:/pjeDS] txSync=null]: org.postgresql.util.PSQLException: FATAL: terminating connection due to administrator command
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:326)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:302)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:297)
+	at sun.reflect.GeneratedMethodAccessor105.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.postgresql.ds.PGPooledConnection$StatementHandler.invoke(PGPooledConnection.java:447)
+	at com.sun.proxy.$Proxy157.execute(Unknown Source)
+	at org.jboss.jca.adapters.jdbc.extensions.postgres.PostgreSQLValidConnectionChecker.isValidConnection(PostgreSQLValidConnectionChecker.java:61)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.isValidConnection(BaseWrapperManagedConnectionFactory.java:1273)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.getInvalidConnections(BaseWrapperManagedConnectionFactory.java:1086)
+	at org.jboss.jca.core.connectionmanager.pool.mcp.SemaphoreConcurrentLinkedDequeManagedConnectionPool.getConnection(SemaphoreConcurrentLinkedDequeManagedConnectionPool.java:379)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getSimpleConnection(AbstractPool.java:632)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getConnection(AbstractPool.java:604)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.getManagedConnection(AbstractConnectionManager.java:624)
+	at org.jboss.jca.core.connectionmanager.tx.TxConnectionManagerImpl.getManagedConnection(TxConnectionManagerImpl.java:430)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.allocateConnection(AbstractConnectionManager.java:789)
+	at org.jboss.jca.adapters.jdbc.WrapperDataSource.getConnection(WrapperDataSource.java:138)
+	at org.jboss.as.connector.subsystems.datasources.WildFlyDataSource.getConnection(WildFlyDataSource.java:64)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:139)
+	at org.hibernate.internal.AbstractSessionImpl$NonContextualJdbcConnectionAccess.obtainConnection(AbstractSessionImpl.java:380)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.obtainConnection(LogicalConnectionImpl.java:228)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.getConnection(LogicalConnectionImpl.java:171)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:63)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:162)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:186)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:160)
+	at org.hibernate.loader.Loader.prepareQueryStatement(Loader.java:1885)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1862)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1839)
+	at org.hibernate.loader.Loader.doQuery(Loader.java:910)
+	at org.hibernate.loader.Loader.doQueryAndInitializeNonLazyCollections(Loader.java:355)
+	at org.hibernate.loader.Loader.doList(Loader.java:2554)
+	at org.hibernate.loader.Loader.doList(Loader.java:2540)
+	at org.hibernate.loader.Loader.listIgnoreQueryCache(Loader.java:2370)
+	at org.hibernate.loader.Loader.list(Loader.java:2365)
+	at org.hibernate.loader.hql.QueryLoader.list(QueryLoader.java:497)
+	at org.hibernate.hql.internal.ast.QueryTranslatorImpl.list(QueryTranslatorImpl.java:387)
+	at org.hibernate.engine.query.spi.HQLQueryPlan.performList(HQLQueryPlan.java:236)
+	at org.hibernate.internal.SessionImpl.list(SessionImpl.java:1300)
+	at org.hibernate.internal.QueryImpl.list(QueryImpl.java:103)
+	at org.hibernate.internal.AbstractQueryImpl.uniqueResult(AbstractQueryImpl.java:966)
+	at org.jbpm.db.JobSession.getFirstAcquirableJob(JobSession.java:52)
+	at org.jbpm.job.executor.JobExecutorThread.acquireJobs(JobExecutorThread.java:115)
+	at org.jbpm.job.executor.JobExecutorThread.run(JobExecutorThread.java:58)
+
+[0m[33m08:54:01,169 WARN  [org.jboss.as.connector.subsystems.datasources.AbstractDataSourceService$WildFlyXaMCF] (JbpmJobExecutor@10.4.54.212:1) IJ030027: Destroying connection that is not valid, due to the following exception: Pooled connection wrapping physical connection null: org.postgresql.util.PSQLException: FATAL: terminating connection due to administrator command
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:326)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:302)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:297)
+	at sun.reflect.GeneratedMethodAccessor105.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.postgresql.ds.PGPooledConnection$StatementHandler.invoke(PGPooledConnection.java:447)
+	at com.sun.proxy.$Proxy157.execute(Unknown Source)
+	at org.jboss.jca.adapters.jdbc.extensions.postgres.PostgreSQLValidConnectionChecker.isValidConnection(PostgreSQLValidConnectionChecker.java:61)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.isValidConnection(BaseWrapperManagedConnectionFactory.java:1273)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.getInvalidConnections(BaseWrapperManagedConnectionFactory.java:1086)
+	at org.jboss.jca.core.connectionmanager.pool.mcp.SemaphoreConcurrentLinkedDequeManagedConnectionPool.getConnection(SemaphoreConcurrentLinkedDequeManagedConnectionPool.java:379)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getSimpleConnection(AbstractPool.java:632)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getConnection(AbstractPool.java:604)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.getManagedConnection(AbstractConnectionManager.java:624)
+	at org.jboss.jca.core.connectionmanager.tx.TxConnectionManagerImpl.getManagedConnection(TxConnectionManagerImpl.java:430)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.allocateConnection(AbstractConnectionManager.java:789)
+	at org.jboss.jca.adapters.jdbc.WrapperDataSource.getConnection(WrapperDataSource.java:138)
+	at org.jboss.as.connector.subsystems.datasources.WildFlyDataSource.getConnection(WildFlyDataSource.java:64)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:139)
+	at org.hibernate.internal.AbstractSessionImpl$NonContextualJdbcConnectionAccess.obtainConnection(AbstractSessionImpl.java:380)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.obtainConnection(LogicalConnectionImpl.java:228)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.getConnection(LogicalConnectionImpl.java:171)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:63)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:162)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:186)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:160)
+	at org.hibernate.loader.Loader.prepareQueryStatement(Loader.java:1885)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1862)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1839)
+	at org.hibernate.loader.Loader.doQuery(Loader.java:910)
+	at org.hibernate.loader.Loader.doQueryAndInitializeNonLazyCollections(Loader.java:355)
+	at org.hibernate.loader.Loader.doList(Loader.java:2554)
+	at org.hibernate.loader.Loader.doList(Loader.java:2540)
+	at org.hibernate.loader.Loader.listIgnoreQueryCache(Loader.java:2370)
+	at org.hibernate.loader.Loader.list(Loader.java:2365)
+	at org.hibernate.loader.hql.QueryLoader.list(QueryLoader.java:497)
+	at org.hibernate.hql.internal.ast.QueryTranslatorImpl.list(QueryTranslatorImpl.java:387)
+	at org.hibernate.engine.query.spi.HQLQueryPlan.performList(HQLQueryPlan.java:236)
+	at org.hibernate.internal.SessionImpl.list(SessionImpl.java:1300)
+	at org.hibernate.internal.QueryImpl.list(QueryImpl.java:103)
+	at org.hibernate.internal.AbstractQueryImpl.uniqueResult(AbstractQueryImpl.java:966)
+	at org.jbpm.db.JobSession.getFirstAcquirableJob(JobSession.java:52)
+	at org.jbpm.job.executor.JobExecutorThread.acquireJobs(JobExecutorThread.java:115)
+	at org.jbpm.job.executor.JobExecutorThread.run(JobExecutorThread.java:58)
+
+[0m[33m08:54:01,169 WARN  [org.jboss.jca.core.connectionmanager.pool.strategy.OnePool] (JbpmJobExecutor@10.4.54.212:1) IJ000621: Destroying connection that could not be validated: org.jboss.jca.core.connectionmanager.listener.TxConnectionListener@6c3e6344[state=DESTROYED managed connection=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@5b76aefb connection handles=0 lastReturned=1797507977767 lastValidated=1797496277536 lastCheckedOut=1797507976137 trackByTx=false pool=org.jboss.jca.core.connectionmanager.pool.strategy.OnePool@77547bc1 mcp=SemaphoreConcurrentLinkedQueueManagedConnectionPool@7f08450d[pool=pjeDS] xaResource=XAResourceWrapperImpl@261847dd[xaResource=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@5b76aefb pad=false overrideRmValue=null productName=PostgreSQL productVersion=14.24 jndiName=java:/pjeDS] txSync=null]
+[0m[33m08:54:01,170 WARN  [org.jboss.jca.core.connectionmanager.listener.TxConnectionListener] (JbpmJobExecutor@10.4.54.212:1) IJ000305: Connection error occured: org.jboss.jca.core.connectionmanager.listener.TxConnectionListener@5827b53c[state=NORMAL managed connection=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@7a9c2121 connection handles=0 lastReturned=1797507977366 lastValidated=1797507950856 lastCheckedOut=1797507976023 trackByTx=false pool=org.jboss.jca.core.connectionmanager.pool.strategy.OnePool@77547bc1 mcp=SemaphoreConcurrentLinkedQueueManagedConnectionPool@7f08450d[pool=pjeDS] xaResource=XAResourceWrapperImpl@2f67ff5f[xaResource=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@7a9c2121 pad=false overrideRmValue=null productName=PostgreSQL productVersion=14.24 jndiName=java:/pjeDS] txSync=null]: org.postgresql.util.PSQLException: FATAL: terminating connection due to administrator command
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:326)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:302)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:297)
+	at sun.reflect.GeneratedMethodAccessor105.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.postgresql.ds.PGPooledConnection$StatementHandler.invoke(PGPooledConnection.java:447)
+	at com.sun.proxy.$Proxy157.execute(Unknown Source)
+	at org.jboss.jca.adapters.jdbc.extensions.postgres.PostgreSQLValidConnectionChecker.isValidConnection(PostgreSQLValidConnectionChecker.java:61)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.isValidConnection(BaseWrapperManagedConnectionFactory.java:1273)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.getInvalidConnections(BaseWrapperManagedConnectionFactory.java:1086)
+	at org.jboss.jca.core.connectionmanager.pool.mcp.SemaphoreConcurrentLinkedDequeManagedConnectionPool.getConnection(SemaphoreConcurrentLinkedDequeManagedConnectionPool.java:379)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getSimpleConnection(AbstractPool.java:632)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getConnection(AbstractPool.java:604)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.getManagedConnection(AbstractConnectionManager.java:624)
+	at org.jboss.jca.core.connectionmanager.tx.TxConnectionManagerImpl.getManagedConnection(TxConnectionManagerImpl.java:430)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.allocateConnection(AbstractConnectionManager.java:789)
+	at org.jboss.jca.adapters.jdbc.WrapperDataSource.getConnection(WrapperDataSource.java:138)
+	at org.jboss.as.connector.subsystems.datasources.WildFlyDataSource.getConnection(WildFlyDataSource.java:64)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:139)
+	at org.hibernate.internal.AbstractSessionImpl$NonContextualJdbcConnectionAccess.obtainConnection(AbstractSessionImpl.java:380)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.obtainConnection(LogicalConnectionImpl.java:228)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.getConnection(LogicalConnectionImpl.java:171)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:63)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:162)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:186)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:160)
+	at org.hibernate.loader.Loader.prepareQueryStatement(Loader.java:1885)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1862)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1839)
+	at org.hibernate.loader.Loader.doQuery(Loader.java:910)
+	at org.hibernate.loader.Loader.doQueryAndInitializeNonLazyCollections(Loader.java:355)
+	at org.hibernate.loader.Loader.doList(Loader.java:2554)
+	at org.hibernate.loader.Loader.doList(Loader.java:2540)
+	at org.hibernate.loader.Loader.listIgnoreQueryCache(Loader.java:2370)
+	at org.hibernate.loader.Loader.list(Loader.java:2365)
+	at org.hibernate.loader.hql.QueryLoader.list(QueryLoader.java:497)
+	at org.hibernate.hql.internal.ast.QueryTranslatorImpl.list(QueryTranslatorImpl.java:387)
+	at org.hibernate.engine.query.spi.HQLQueryPlan.performList(HQLQueryPlan.java:236)
+	at org.hibernate.internal.SessionImpl.list(SessionImpl.java:1300)
+	at org.hibernate.internal.QueryImpl.list(QueryImpl.java:103)
+	at org.hibernate.internal.AbstractQueryImpl.uniqueResult(AbstractQueryImpl.java:966)
+	at org.jbpm.db.JobSession.getFirstAcquirableJob(JobSession.java:52)
+	at org.jbpm.job.executor.JobExecutorThread.acquireJobs(JobExecutorThread.java:115)
+	at org.jbpm.job.executor.JobExecutorThread.run(JobExecutorThread.java:58)
+
+[0m[33m08:54:01,170 WARN  [org.jboss.as.connector.subsystems.datasources.AbstractDataSourceService$WildFlyXaMCF] (JbpmJobExecutor@10.4.54.212:1) IJ030027: Destroying connection that is not valid, due to the following exception: Pooled connection wrapping physical connection null: org.postgresql.util.PSQLException: FATAL: terminating connection due to administrator command
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:326)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:302)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:297)
+	at sun.reflect.GeneratedMethodAccessor105.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.postgresql.ds.PGPooledConnection$StatementHandler.invoke(PGPooledConnection.java:447)
+	at com.sun.proxy.$Proxy157.execute(Unknown Source)
+	at org.jboss.jca.adapters.jdbc.extensions.postgres.PostgreSQLValidConnectionChecker.isValidConnection(PostgreSQLValidConnectionChecker.java:61)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.isValidConnection(BaseWrapperManagedConnectionFactory.java:1273)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.getInvalidConnections(BaseWrapperManagedConnectionFactory.java:1086)
+	at org.jboss.jca.core.connectionmanager.pool.mcp.SemaphoreConcurrentLinkedDequeManagedConnectionPool.getConnection(SemaphoreConcurrentLinkedDequeManagedConnectionPool.java:379)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getSimpleConnection(AbstractPool.java:632)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getConnection(AbstractPool.java:604)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.getManagedConnection(AbstractConnectionManager.java:624)
+	at org.jboss.jca.core.connectionmanager.tx.TxConnectionManagerImpl.getManagedConnection(TxConnectionManagerImpl.java:430)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.allocateConnection(AbstractConnectionManager.java:789)
+	at org.jboss.jca.adapters.jdbc.WrapperDataSource.getConnection(WrapperDataSource.java:138)
+	at org.jboss.as.connector.subsystems.datasources.WildFlyDataSource.getConnection(WildFlyDataSource.java:64)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:139)
+	at org.hibernate.internal.AbstractSessionImpl$NonContextualJdbcConnectionAccess.obtainConnection(AbstractSessionImpl.java:380)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.obtainConnection(LogicalConnectionImpl.java:228)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.getConnection(LogicalConnectionImpl.java:171)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:63)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:162)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:186)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:160)
+	at org.hibernate.loader.Loader.prepareQueryStatement(Loader.java:1885)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1862)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1839)
+	at org.hibernate.loader.Loader.doQuery(Loader.java:910)
+	at org.hibernate.loader.Loader.doQueryAndInitializeNonLazyCollections(Loader.java:355)
+	at org.hibernate.loader.Loader.doList(Loader.java:2554)
+	at org.hibernate.loader.Loader.doList(Loader.java:2540)
+	at org.hibernate.loader.Loader.listIgnoreQueryCache(Loader.java:2370)
+	at org.hibernate.loader.Loader.list(Loader.java:2365)
+	at org.hibernate.loader.hql.QueryLoader.list(QueryLoader.java:497)
+	at org.hibernate.hql.internal.ast.QueryTranslatorImpl.list(QueryTranslatorImpl.java:387)
+	at org.hibernate.engine.query.spi.HQLQueryPlan.performList(HQLQueryPlan.java:236)
+	at org.hibernate.internal.SessionImpl.list(SessionImpl.java:1300)
+	at org.hibernate.internal.QueryImpl.list(QueryImpl.java:103)
+	at org.hibernate.internal.AbstractQueryImpl.uniqueResult(AbstractQueryImpl.java:966)
+	at org.jbpm.db.JobSession.getFirstAcquirableJob(JobSession.java:52)
+	at org.jbpm.job.executor.JobExecutorThread.acquireJobs(JobExecutorThread.java:115)
+	at org.jbpm.job.executor.JobExecutorThread.run(JobExecutorThread.java:58)
+
+[0m[33m08:54:01,170 WARN  [org.jboss.jca.core.connectionmanager.pool.strategy.OnePool] (JbpmJobExecutor@10.4.54.212:1) IJ000621: Destroying connection that could not be validated: org.jboss.jca.core.connectionmanager.listener.TxConnectionListener@5827b53c[state=DESTROYED managed connection=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@7a9c2121 connection handles=0 lastReturned=1797507977366 lastValidated=1797507950856 lastCheckedOut=1797507976023 trackByTx=false pool=org.jboss.jca.core.connectionmanager.pool.strategy.OnePool@77547bc1 mcp=SemaphoreConcurrentLinkedQueueManagedConnectionPool@7f08450d[pool=pjeDS] xaResource=XAResourceWrapperImpl@2f67ff5f[xaResource=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@7a9c2121 pad=false overrideRmValue=null productName=PostgreSQL productVersion=14.24 jndiName=java:/pjeDS] txSync=null]
+[0m[33m08:54:01,172 WARN  [org.jboss.jca.core.connectionmanager.listener.TxConnectionListener] (JbpmJobExecutor@10.4.54.212:1) IJ000305: Connection error occured: org.jboss.jca.core.connectionmanager.listener.TxConnectionListener@ac27c7c[state=NORMAL managed connection=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@46695d58 connection handles=0 lastReturned=1797507976079 lastValidated=1797507976052 lastCheckedOut=1797507976078 trackByTx=false pool=org.jboss.jca.core.connectionmanager.pool.strategy.OnePool@77547bc1 mcp=SemaphoreConcurrentLinkedQueueManagedConnectionPool@7f08450d[pool=pjeDS] xaResource=XAResourceWrapperImpl@2f25ba72[xaResource=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@46695d58 pad=false overrideRmValue=null productName=PostgreSQL productVersion=14.24 jndiName=java:/pjeDS] txSync=null]: org.postgresql.util.PSQLException: FATAL: terminating connection due to administrator command
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:326)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:302)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:297)
+	at sun.reflect.GeneratedMethodAccessor105.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.postgresql.ds.PGPooledConnection$StatementHandler.invoke(PGPooledConnection.java:447)
+	at com.sun.proxy.$Proxy157.execute(Unknown Source)
+	at org.jboss.jca.adapters.jdbc.extensions.postgres.PostgreSQLValidConnectionChecker.isValidConnection(PostgreSQLValidConnectionChecker.java:61)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.isValidConnection(BaseWrapperManagedConnectionFactory.java:1273)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.getInvalidConnections(BaseWrapperManagedConnectionFactory.java:1086)
+	at org.jboss.jca.core.connectionmanager.pool.mcp.SemaphoreConcurrentLinkedDequeManagedConnectionPool.getConnection(SemaphoreConcurrentLinkedDequeManagedConnectionPool.java:379)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getSimpleConnection(AbstractPool.java:632)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getConnection(AbstractPool.java:604)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.getManagedConnection(AbstractConnectionManager.java:624)
+	at org.jboss.jca.core.connectionmanager.tx.TxConnectionManagerImpl.getManagedConnection(TxConnectionManagerImpl.java:430)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.allocateConnection(AbstractConnectionManager.java:789)
+	at org.jboss.jca.adapters.jdbc.WrapperDataSource.getConnection(WrapperDataSource.java:138)
+	at org.jboss.as.connector.subsystems.datasources.WildFlyDataSource.getConnection(WildFlyDataSource.java:64)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:139)
+	at org.hibernate.internal.AbstractSessionImpl$NonContextualJdbcConnectionAccess.obtainConnection(AbstractSessionImpl.java:380)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.obtainConnection(LogicalConnectionImpl.java:228)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.getConnection(LogicalConnectionImpl.java:171)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:63)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:162)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:186)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:160)
+	at org.hibernate.loader.Loader.prepareQueryStatement(Loader.java:1885)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1862)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1839)
+	at org.hibernate.loader.Loader.doQuery(Loader.java:910)
+	at org.hibernate.loader.Loader.doQueryAndInitializeNonLazyCollections(Loader.java:355)
+	at org.hibernate.loader.Loader.doList(Loader.java:2554)
+	at org.hibernate.loader.Loader.doList(Loader.java:2540)
+	at org.hibernate.loader.Loader.listIgnoreQueryCache(Loader.java:2370)
+	at org.hibernate.loader.Loader.list(Loader.java:2365)
+	at org.hibernate.loader.hql.QueryLoader.list(QueryLoader.java:497)
+	at org.hibernate.hql.internal.ast.QueryTranslatorImpl.list(QueryTranslatorImpl.java:387)
+	at org.hibernate.engine.query.spi.HQLQueryPlan.performList(HQLQueryPlan.java:236)
+	at org.hibernate.internal.SessionImpl.list(SessionImpl.java:1300)
+	at org.hibernate.internal.QueryImpl.list(QueryImpl.java:103)
+	at org.hibernate.internal.AbstractQueryImpl.uniqueResult(AbstractQueryImpl.java:966)
+	at org.jbpm.db.JobSession.getFirstAcquirableJob(JobSession.java:52)
+	at org.jbpm.job.executor.JobExecutorThread.acquireJobs(JobExecutorThread.java:115)
+	at org.jbpm.job.executor.JobExecutorThread.run(JobExecutorThread.java:58)
+
+[0m[33m08:54:01,173 WARN  [org.jboss.as.connector.subsystems.datasources.AbstractDataSourceService$WildFlyXaMCF] (JbpmJobExecutor@10.4.54.212:1) IJ030027: Destroying connection that is not valid, due to the following exception: Pooled connection wrapping physical connection null: org.postgresql.util.PSQLException: FATAL: terminating connection due to administrator command
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2725)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2412)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:371)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:502)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:419)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:341)
+	at org.postgresql.jdbc.PgStatement.executeCachedSql(PgStatement.java:326)
+	at org.postgresql.jdbc.PgStatement.executeWithFlags(PgStatement.java:302)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:297)
+	at sun.reflect.GeneratedMethodAccessor105.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.postgresql.ds.PGPooledConnection$StatementHandler.invoke(PGPooledConnection.java:447)
+	at com.sun.proxy.$Proxy157.execute(Unknown Source)
+	at org.jboss.jca.adapters.jdbc.extensions.postgres.PostgreSQLValidConnectionChecker.isValidConnection(PostgreSQLValidConnectionChecker.java:61)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.isValidConnection(BaseWrapperManagedConnectionFactory.java:1273)
+	at org.jboss.jca.adapters.jdbc.BaseWrapperManagedConnectionFactory.getInvalidConnections(BaseWrapperManagedConnectionFactory.java:1086)
+	at org.jboss.jca.core.connectionmanager.pool.mcp.SemaphoreConcurrentLinkedDequeManagedConnectionPool.getConnection(SemaphoreConcurrentLinkedDequeManagedConnectionPool.java:379)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getSimpleConnection(AbstractPool.java:632)
+	at org.jboss.jca.core.connectionmanager.pool.AbstractPool.getConnection(AbstractPool.java:604)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.getManagedConnection(AbstractConnectionManager.java:624)
+	at org.jboss.jca.core.connectionmanager.tx.TxConnectionManagerImpl.getManagedConnection(TxConnectionManagerImpl.java:430)
+	at org.jboss.jca.core.connectionmanager.AbstractConnectionManager.allocateConnection(AbstractConnectionManager.java:789)
+	at org.jboss.jca.adapters.jdbc.WrapperDataSource.getConnection(WrapperDataSource.java:138)
+	at org.jboss.as.connector.subsystems.datasources.WildFlyDataSource.getConnection(WildFlyDataSource.java:64)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:139)
+	at org.hibernate.internal.AbstractSessionImpl$NonContextualJdbcConnectionAccess.obtainConnection(AbstractSessionImpl.java:380)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.obtainConnection(LogicalConnectionImpl.java:228)
+	at org.hibernate.engine.jdbc.internal.LogicalConnectionImpl.getConnection(LogicalConnectionImpl.java:171)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.connection(StatementPreparerImpl.java:63)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$5.doPrepare(StatementPreparerImpl.java:162)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl$StatementPreparationTemplate.prepareStatement(StatementPreparerImpl.java:186)
+	at org.hibernate.engine.jdbc.internal.StatementPreparerImpl.prepareQueryStatement(StatementPreparerImpl.java:160)
+	at org.hibernate.loader.Loader.prepareQueryStatement(Loader.java:1885)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1862)
+	at org.hibernate.loader.Loader.executeQueryStatement(Loader.java:1839)
+	at org.hibernate.loader.Loader.doQuery(Loader.java:910)
+	at org.hibernate.loader.Loader.doQueryAndInitializeNonLazyCollections(Loader.java:355)
+	at org.hibernate.loader.Loader.doList(Loader.java:2554)
+	at org.hibernate.loader.Loader.doList(Loader.java:2540)
+	at org.hibernate.loader.Loader.listIgnoreQueryCache(Loader.java:2370)
+	at org.hibernate.loader.Loader.list(Loader.java:2365)
+	at org.hibernate.loader.hql.QueryLoader.list(QueryLoader.java:497)
+	at org.hibernate.hql.internal.ast.QueryTranslatorImpl.list(QueryTranslatorImpl.java:387)
+	at org.hibernate.engine.query.spi.HQLQueryPlan.performList(HQLQueryPlan.java:236)
+	at org.hibernate.internal.SessionImpl.list(SessionImpl.java:1300)
+	at org.hibernate.internal.QueryImpl.list(QueryImpl.java:103)
+	at org.hibernate.internal.AbstractQueryImpl.uniqueResult(AbstractQueryImpl.java:966)
+	at org.jbpm.db.JobSession.getFirstAcquirableJob(JobSession.java:52)
+	at org.jbpm.job.executor.JobExecutorThread.acquireJobs(JobExecutorThread.java:115)
+	at org.jbpm.job.executor.JobExecutorThread.run(JobExecutorThread.java:58)
+
+[0m[33m08:54:01,173 WARN  [org.jboss.jca.core.connectionmanager.pool.strategy.OnePool] (JbpmJobExecutor@10.4.54.212:1) IJ000621: Destroying connection that could not be validated: org.jboss.jca.core.connectionmanager.listener.TxConnectionListener@ac27c7c[state=DESTROYED managed connection=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@46695d58 connection handles=0 lastReturned=1797507976079 lastValidated=1797507976052 lastCheckedOut=1797507976078 trackByTx=false pool=org.jboss.jca.core.connectionmanager.pool.strategy.OnePool@77547bc1 mcp=SemaphoreConcurrentLinkedQueueManagedConnectionPool@7f08450d[pool=pjeDS] xaResource=XAResourceWrapperImpl@2f25ba72[xaResource=org.jboss.jca.adapters.jdbc.xa.XAManagedConnection@46695d58 pad=false overrideRmValue=null productName=PostgreSQL productVersion=14.24 jndiName=java:/pjeDS] txSync=null]
+[0m[33m08:54:03,121 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,123 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,123 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,123 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,217 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,227 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,232 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,239 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,243 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,245 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,245 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,245 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,390 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,399 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,409 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,414 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,416 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,416 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,416 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,566 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,569 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,569 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,569 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,649 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,651 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,651 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,652 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,760 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:03,761 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,762 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:03,762 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-5) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,329 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,331 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,331 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,331 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,410 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,412 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,413 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,414 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,415 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,416 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,416 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,416 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,528 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,531 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,533 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,534 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,535 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,536 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,536 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,580 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,582 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,583 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,583 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,593 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,594 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,594 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,594 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,603 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:10,604 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,604 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:10,604 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-9) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[0m08:54:16,697 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-3) Destroying HttpSession after REST request
+[0m[33m08:54:19,419 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALB=FpByuJbsK/Q9xZovpetLB4WraGPKCQsYtyLhtDRQozBC3gfXGvcv8Jxawr15heZSUdI2YEp0fpkTfmt4IWgGxSWt/bvKdgZiiCQkDv3coch9aQQICjxccNfOdcpk; Expires=Thu, 24 Dec 2026 11:54:19 GMT; Path=/". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:19 GMT
+[0m[33m08:54:19,419 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALBCORS=FpByuJbsK/Q9xZovpetLB4WraGPKCQsYtyLhtDRQozBC3gfXGvcv8Jxawr15heZSUdI2YEp0fpkTfmt4IWgGxSWt/bvKdgZiiCQkDv3coch9aQQICjxccNfOdcpk; Expires=Thu, 24 Dec 2026 11:54:19 GMT; Path=/; SameSite=None; Secure". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:19 GMT
+[0m[33m08:54:19,426 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALB=iROIcE0JZ7MnTAWXAnJElik93WNTW6JiQKDbrmM/GoFnM75eluAETYiMIEY8qi30/F3y3exzbCqNs6D9U2OrHbMry17IEbidSVdwhGQaX2gSzJE0WKDqK6+MPHC1; Expires=Thu, 24 Dec 2026 11:54:19 GMT; Path=/". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:19 GMT
+[0m[33m08:54:19,426 WARN  [org.apache.http.client.protocol.ResponseProcessCookies] (default task-1) Invalid cookie header: "Set-Cookie: AWSALBCORS=iROIcE0JZ7MnTAWXAnJElik93WNTW6JiQKDbrmM/GoFnM75eluAETYiMIEY8qi30/F3y3exzbCqNs6D9U2OrHbMry17IEbidSVdwhGQaX2gSzJE0WKDqK6+MPHC1; Expires=Thu, 24 Dec 2026 11:54:19 GMT; Path=/; SameSite=None; Secure". Invalid 'expires' attribute: Thu, 24 Dec 2026 11:54:19 GMT
+[0m[33m08:54:20,700 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-8) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:20,702 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-16) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:20,825 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-6) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:20,825 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-10) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[31m08:54:20,831 ERROR [br.jus.cnj.pje.business.dao.ParametroDAO] (default task-10) Não há parâmetro ativo com nome [pje:analytics:server:url].
+[0m[33m08:54:20,834 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-14) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:20,834 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-12) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:20,836 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-4) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[0m08:54:20,866 INFO  [br.jus.cnj.pje.business.dao.FluxoDAO] (default task-12) LISTA DE TAREFAS - CARREGANDO A PARTIR DO BANCO...
+[0m[0m08:54:20,872 INFO  [br.jus.cnj.pje.business.dao.FluxoDAO] (default task-4) LISTA DE TAREFAS - CARREGANDO A PARTIR DO BANCO...
+[0m[0m08:54:20,883 INFO  [br.jus.cnj.pje.business.dao.FluxoDAO] (default task-4) LISTA DE TAREFAS - CARREGADO DO BANCO, GERANDO CACHE: {"idPapel":1,"idLocalizacaoModelo":1229,"idUsuario":5495949,"query":"SELECT nm_tarefa, count(id_processo_tarefa), MIN(id_task) AS id_task FROM (  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = false  AND ptar.in_bloqueado = false AND ptar.id_localizacao IN (:idsLocalizacoesFisicas) AND EXISTS (SELECT 1 FROM tb_processo_tag pt INNER JOIN tb_tag t on pt.id_tag = t.id INNER JOIN tb_tag_favorita tf on tf.id_tag = pt.id_tag WHERE tf.id_usuario = :idUsuarioFavorito and pt.id_processo = ptar.id_processo_trf AND t.id_localizacao = :idLocalizacaoFisica )  UNION  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = true AND ptar.cd_nivel_acesso <= :nivelAcessoSigilo  AND ptar.in_bloqueado = false AND ptar.id_localizacao IN (:idsLocalizacoesFisicas) AND EXISTS (SELECT 1 FROM tb_processo_tag pt INNER JOIN tb_tag t on pt.id_tag = t.id INNER JOIN tb_tag_favorita tf on tf.id_tag = pt.id_tag WHERE tf.id_usuario = :idUsuarioFavorito and pt.id_processo = ptar.id_processo_trf AND t.id_localizacao = :idLocalizacaoFisica )  UNION  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar  INNER JOIN tb_proc_visibilida_segredo vis on vis.id_processo_trf = ptar.id_processo_trf \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = true AND vis.id_pessoa = :idUsuario AND ptar.id_localizacao IN (:idsLocalizacoesFisicas) AND EXISTS (SELECT 1 FROM tb_processo_tag pt INNER JOIN tb_tag t on pt.id_tag = t.id INNER JOIN tb_tag_favorita tf on tf.id_tag = pt.id_tag WHERE tf.id_usuario = :idUsuarioFavorito and pt.id_processo = ptar.id_processo_trf AND t.id_localizacao = :idLocalizacaoFisica )  ) uniaoPesquisas GROUP BY nm_tarefa","idLocalizacaoFisica":9551,"idUsuarioFavorito":5495949,"idsLocalizacoesFisicas":[9551],"nivelAcessoSigilo":4}
+[0m[0m08:54:20,893 INFO  [br.jus.cnj.pje.business.dao.FluxoDAO] (default task-12) LISTA DE TAREFAS - CARREGADO DO BANCO, GERANDO CACHE: {"idPapel":1,"idsLocalizacoesFisicas":[9551],"nivelAcessoSigilo":4,"idLocalizacaoModelo":1229,"idUsuario":5495949,"query":"SELECT nm_tarefa, count(id_processo_tarefa), MIN(id_task) AS id_task FROM (  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = false  AND ptar.in_bloqueado = false AND ptar.id_localizacao IN (:idsLocalizacoesFisicas)  UNION  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = true AND ptar.cd_nivel_acesso <= :nivelAcessoSigilo  AND ptar.in_bloqueado = false AND ptar.id_localizacao IN (:idsLocalizacoesFisicas)  UNION  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar  INNER JOIN tb_proc_visibilida_segredo vis on vis.id_processo_trf = ptar.id_processo_trf \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = true AND vis.id_pessoa = :idUsuario AND ptar.id_localizacao IN (:idsLocalizacoesFisicas)  ) uniaoPesquisas GROUP BY nm_tarefa"}
+[0m[33m08:54:20,948 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-11) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:20,948 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-2) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[31m08:54:20,954 ERROR [br.jus.cnj.pje.business.dao.ParametroDAO] (default task-2) Não há parâmetro ativo com nome [pje:analytics:superset:url].
+[0m[31m08:54:20,954 ERROR [br.jus.cnj.pje.business.dao.ParametroDAO] (default task-11) Não há parâmetro ativo com nome [pje:analytics:token].
+[0m[33m08:54:21,069 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[31m08:54:21,074 ERROR [br.jus.cnj.pje.business.dao.ParametroDAO] (default task-9) Não há parâmetro ativo com nome [pje:analytics:jasperserver:url].
+[0m[0m08:54:22,787 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-3) Destroying HttpSession after REST request
+[0m[33m08:54:24,635 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-8) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[0m08:54:24,657 INFO  [br.jus.cnj.pje.business.dao.FluxoDAO] (default task-8) LISTA DE TAREFAS - CARREGANDO A PARTIR DO BANCO...
+[0m[0m08:54:24,665 INFO  [br.jus.cnj.pje.business.dao.FluxoDAO] (default task-8) LISTA DE TAREFAS - CARREGADO DO BANCO, GERANDO CACHE: {"numeroProcesso":"0020862-33.2015.8.17.2001","idPapel":1,"idLocalizacaoModelo":1229,"idUsuario":5495949,"query":"SELECT nm_tarefa, count(id_processo_tarefa), MIN(id_task) AS id_task FROM (  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar \t\tINNER JOIN tb_processo_trf proctrf ON proctrf.id_processo_trf = ptar.id_processo_trf \t\tINNER JOIN core.tb_processo p ON proctrf.id_processo_trf= p.id_processo \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = false  AND ptar.in_bloqueado = false  AND p.nr_processo = :numeroProcesso AND ptar.id_localizacao IN (:idsLocalizacoesFisicas)  UNION  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar \t\tINNER JOIN tb_processo_trf proctrf ON proctrf.id_processo_trf = ptar.id_processo_trf \t\tINNER JOIN core.tb_processo p ON proctrf.id_processo_trf= p.id_processo \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = true AND ptar.cd_nivel_acesso <= :nivelAcessoSigilo  AND ptar.in_bloqueado = false  AND p.nr_processo = :numeroProcesso AND ptar.id_localizacao IN (:idsLocalizacoesFisicas)  UNION  SELECT  ptar.nm_tarefa, ptar.id_processo_tarefa, ptar.id_task \t\tFROM tb_processo_tarefa ptar \t\tINNER JOIN tb_processo_trf proctrf ON proctrf.id_processo_trf = ptar.id_processo_trf \t\tINNER JOIN core.tb_processo p ON proctrf.id_processo_trf= p.id_processo  INNER JOIN tb_proc_visibilida_segredo vis on vis.id_processo_trf = ptar.id_processo_trf \t\tWHERE EXISTS (SELECT 1 FROM tb_proc_localizacao_ibpm tl  WHERE 1=1   \t\t            AND tl.id_task_jbpm = ptar.id_task   \t\t     \t\t AND tl.id_localizacao = :idLocalizacaoModelo    \t\t     \t     AND tl.id_papel = :idPapel)   AND ptar.in_segredo_justica = true AND vis.id_pessoa = :idUsuario  AND p.nr_processo = :numeroProcesso AND ptar.id_localizacao IN (:idsLocalizacoesFisicas)  ) uniaoPesquisas GROUP BY nm_tarefa","idsLocalizacoesFisicas":[9551],"nivelAcessoSigilo":4}
+[0m[33m08:54:25,305 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-4) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,305 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-10) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,314 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-14) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,316 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-12) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,316 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-11) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,316 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-2) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,321 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-13) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,322 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,322 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-15) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,322 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-3) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,323 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-1) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[31m08:54:25,352 ERROR [br.jus.cnj.pje.business.dao.ParametroDAO] (default task-1) Não há parâmetro ativo com nome [pje:label:filtro:liminar].
+[0m[33m08:54:25,607 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-16) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:25,608 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-7) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[31m08:54:25,611 ERROR [br.jus.cnj.pje.business.dao.ParametroDAO] (default task-16) Não há parâmetro ativo com nome [pje:title:icone:liminar].
+[0m[31m08:54:25,613 ERROR [br.jus.cnj.pje.business.dao.ParametroDAO] (default task-7) Não há parâmetro ativo com nome [pje:card:cores_dias_corridos].
+[0m[33m08:54:26,353 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-8) getEntity(br.jus.pje.nucleo.entidades.TipoProcessoDocumento, idTipoProcessoDocumentoEmenta) no encontrou a entidade para o id=-1.
+[0m[33m08:54:26,354 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-8) getEntity(br.jus.pje.nucleo.entidades.TipoProcessoDocumento, idTipoProcessoDocumentoRelatorio) no encontrou a entidade para o id=-1.
+[0m[33m08:54:26,357 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-8) getEntity(br.jus.pje.nucleo.entidades.TipoProcessoDocumentoTrf, idTipoProcessoDocumentoAcordao) no encontrou a entidade para o id=-1.
+[0m[33m08:54:26,392 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-6) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:26,392 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-9) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:26,392 WARN  [br.com.infox.cliente.util.ParametroUtil] (default task-1) O parametro ENV_PJE_DOCS_URL no est configurado
+[0m[33m08:54:26,545 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:26,551 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:26,551 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:26,551 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:26,551 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:26,551 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:26,551 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:26,917 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:26,917 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:26,918 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:26,918 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:26,918 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:26,919 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:26,919 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-8) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[0m08:54:27,574 INFO  [org.apache.cxf.wsdl.service.factory.ReflectionServiceFactoryBean] (default task-8) Creating Service {http://ws.pje.cnj.jus.br/}ConsultaPJeService from WSDL: https://pje.cloud.tjpe.jus.br/2g/ConsultaPJe?wsdl
+[0m[33m08:54:30,198 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-4) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:32,117 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-13) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:34,306 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-11) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[33m08:54:36,703 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:36,735 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:36,735 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:36,735 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:36,890 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:36,892 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:36,893 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:37,000 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-2) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[0m08:54:38,956 INFO  [org.hibernate.event.internal.DefaultDeleteEventListener] (default task-16) HHH000114: Handling transient entity in delete processing
+[0m[0m08:54:39,076 INFO  [org.apache.cxf.wsdl.service.factory.ReflectionServiceFactoryBean] (default task-16) Creating Service {http://www.cnj.jus.br/servico-intercomunicacao-2.2.2/}IntercomunicacaoService from WSDL: http://pje-2g-isolado.tjpe-producao-pje.svc.cluster.local:8080/2g/intercomunicacao?wsdl
+[0m[0m08:54:39,085 INFO  [org.apache.cxf.wsdl.service.factory.ReflectionServiceFactoryBean] (default task-16) Creating Service {http://www.cnj.jus.br/servico-intercomunicacao-2.2.2/}IntercomunicacaoService from WSDL: http://pje-2g-isolado.tjpe-producao-pje.svc.cluster.local:8080/2g/intercomunicacao?wsdl
+[0m[33m08:54:40,552 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:40,553 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:40,553 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,057 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,067 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,193 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,195 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,201 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,204 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,204 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,204 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,204 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,204 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,204 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,204 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,205 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,208 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,217 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,225 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,232 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,263 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,269 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,409 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,411 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,414 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,417 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,421 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,421 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,422 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,427 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,435 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,527 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,530 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,530 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,530 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,743 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,825 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,828 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,828 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,828 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,828 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,902 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,987 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:41,989 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,989 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:41,989 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,059 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,131 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,135 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,136 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,136 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,137 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,157 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,163 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,236 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,238 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,240 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,241 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,241 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,345 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,349 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,427 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,430 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,432 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,432 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,433 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,583 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,697 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,702 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,810 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,812 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,812 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,813 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,911 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,915 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,997 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:42,998 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,998 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:42,998 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,022 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,097 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,099 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,100 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,100 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,100 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,124 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,130 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,216 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,218 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,218 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,218 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,224 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,228 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,237 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,238 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,239 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,239 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,346 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,349 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,360 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,362 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,363 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,364 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,364 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,364 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,364 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,524 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,534 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,535 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,535 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,536 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,544 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,556 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,558 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,558 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,558 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,749 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,756 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,760 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,763 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,764 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,764 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,764 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,764 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,773 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,783 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,785 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.PessoaFisica - this operation breaks ==
+[0m[33m08:54:43,787 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,787 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[33m08:54:43,787 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class br.jus.pje.nucleo.entidades.Pessoa - this operation breaks ==
+[0m[0m08:54:43,863 INFO  [org.apache.cxf.wsdl.service.factory.ReflectionServiceFactoryBean] (default task-16) Creating Service {http://www.cnj.jus.br/servico-intercomunicacao-2.2.2/}IntercomunicacaoService from WSDL: http://pje-2g-isolado.tjpe-producao-pje.svc.cluster.local:8080/2g/intercomunicacao?wsdl
+[0m[0m08:54:43,871 INFO  [org.apache.cxf.wsdl.service.factory.ReflectionServiceFactoryBean] (default task-16) Creating Service {http://www.cnj.jus.br/servico-intercomunicacao-2.2.2/}IntercomunicacaoService from WSDL: http://pje-2g-isolado.tjpe-producao-pje.svc.cluster.local:8080/2g/intercomunicacao?wsdl
+[0m[0m08:54:46,700 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-8) Destroying HttpSession after REST request
+[0m[0m08:54:49,269 INFO  [org.hibernate.event.internal.DefaultDeleteEventListener] (default task-16) HHH000114: Handling transient entity in delete processing
+[0m[31m08:54:49,270 ERROR [stderr] (default task-16) java.lang.Exception: Falha ao obter os dados do certificado do documento, erro 
+[0m[31m08:54:49,270 ERROR [stderr] (default task-16) Data/Hora: 17-12-2026 08:54:49
+[0m[31m08:54:49,270 ERROR [stderr] (default task-16)  | Host: pje-2g-isolado-0.pje-2g-isolado.tjpe-producao-pje.svc.cluster.local
+[0m[31m08:54:49,270 ERROR [stderr] (default task-16)  | URL: 
+[0m[31m08:54:49,270 ERROR [stderr] (default task-16)  | Login: 99988877714
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16)  | Nome do usurio: Usuário da Remessa
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16)  | Perfil: TJPE / Servidor Remessa Processo
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16)  |  Empty input
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16) 	at br.com.infox.cliente.home.AbstractIntercomunicacaoHome.enviarProcesso(AbstractIntercomunicacaoHome.java:176)
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16) 	at br.com.infox.cliente.home.IntercomunicacaoRemessaHome.enviarProcesso(IntercomunicacaoRemessaHome.java:670)
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16) 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16) 	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16) 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[0m[31m08:54:49,271 ERROR [stderr] (default task-16) 	at java.lang.reflect.Method.invoke(Method.java:498)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.util.Reflections.invoke(Reflections.java:22)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.RootInvocationContext.proceed(RootInvocationContext.java:32)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:56)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.transaction.RollbackInterceptor.aroundInvoke(RollbackInterceptor.java:28)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.core.BijectionInterceptor.aroundInvoke(BijectionInterceptor.java:77)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.bpm.BusinessProcessInterceptor.aroundInvoke(BusinessProcessInterceptor.java:51)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.transaction.TransactionInterceptor$1.work(TransactionInterceptor.java:97)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.util.Work.workInTransaction(Work.java:61)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.transaction.TransactionInterceptor.aroundInvoke(TransactionInterceptor.java:91)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.core.MethodContextInterceptor.aroundInvoke(MethodContextInterceptor.java:44)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.SeamInvocationContext.proceed(SeamInvocationContext.java:68)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.RootInterceptor.invoke(RootInterceptor.java:107)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.JavaBeanInterceptor.interceptInvocation(JavaBeanInterceptor.java:185)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at org.jboss.seam.intercept.JavaBeanInterceptor.invoke(JavaBeanInterceptor.java:103)
+[0m[31m08:54:49,272 ERROR [stderr] (default task-16) 	at br.com.infox.cliente.home.IntercomunicacaoRemessaHome_$$_javassist_seam_351.enviarProcesso(IntercomunicacaoRemessaHome_$$_javassist_seam_351.java)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at java.lang.reflect.Method.invoke(Method.java:498)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.jboss.el.util.ReflectionUtil.invokeMethod(ReflectionUtil.java:335)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.jboss.el.util.ReflectionUtil.invokeMethod(ReflectionUtil.java:280)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.jboss.el.parser.AstMethodSuffix.getValue(AstMethodSuffix.java:59)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.jboss.el.parser.AstMethodSuffix.invoke(AstMethodSuffix.java:65)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.jboss.el.parser.AstValue.invoke(AstValue.java:96)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.jboss.el.MethodExpressionImpl.invoke(MethodExpressionImpl.java:276)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at com.sun.facelets.el.TagMethodExpression.invoke(TagMethodExpression.java:68)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at javax.faces.component.MethodBindingMethodExpressionAdapter.invoke(MethodBindingMethodExpressionAdapter.java:88)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at com.sun.faces.application.ActionListenerImpl.processAction(ActionListenerImpl.java:102)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at javax.faces.component.UICommand.broadcast(UICommand.java:387)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.ajax4jsf.component.AjaxActionComponent.broadcast(AjaxActionComponent.java:55)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.ajax4jsf.component.UIInclude.broadcast(UIInclude.java:170)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.ajax4jsf.component.AjaxViewRoot.processEvents(AjaxViewRoot.java:329)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.ajax4jsf.component.AjaxViewRoot.broadcastEventsForPhase(AjaxViewRoot.java:304)
+[0m[31m08:54:49,273 ERROR [stderr] (default task-16) 	at org.ajax4jsf.component.AjaxViewRoot.processPhase(AjaxViewRoot.java:261)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at org.ajax4jsf.component.AjaxViewRoot.processApplication(AjaxViewRoot.java:474)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at com.sun.faces.lifecycle.InvokeApplicationPhase.execute(InvokeApplicationPhase.java:82)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at com.sun.faces.lifecycle.LifecycleImpl.execute(LifecycleImpl.java:118)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at javax.faces.webapp.FacesServlet.service(FacesServlet.java:265)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:85)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.websockets.jsr.JsrWebSocketFilter.doFilter(JsrWebSocketFilter.java:130)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at br.jus.cnj.pje.integracao.pje2.LocalNetworkPolicyFilter.doFilter(LocalNetworkPolicyFilter.java:39)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at br.jus.cnj.pje.integracao.pje2.LogFilter.doFilter(LogFilter.java:57)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:83)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,274 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.web.IdentityFilter.doFilter(IdentityFilter.java:40)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.web.LoggingFilter.doFilter(LoggingFilter.java:60)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.web.MultipartFilter.doFilter(MultipartFilter.java:90)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.web.ExceptionFilter.doFilter(ExceptionFilter.java:64)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.web.RedirectFilter.doFilter(RedirectFilter.java:45)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.ajax4jsf.webapp.BaseXMLFilter.doXmlFilter(BaseXMLFilter.java:203)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.ajax4jsf.webapp.BaseFilter.handleRequest(BaseFilter.java:290)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.ajax4jsf.webapp.BaseFilter.processUploadsAndHandleRequest(BaseFilter.java:388)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.ajax4jsf.webapp.BaseFilter.doFilter(BaseFilter.java:515)
+[0m[31m08:54:49,275 ERROR [stderr] (default task-16) 	at org.jboss.seam.web.Ajax4jsfFilter.doFilter(Ajax4jsfFilter.java:56)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:69)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter$FilterChainImpl.doFilter(SeamFilter.java:73)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at org.jboss.seam.servlet.SeamFilter.doFilter(SeamFilter.java:158)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at br.jus.cnj.pje.nucleo.PjeFilter.doFilter(PjeFilter.java:38)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at br.jus.tjpe.pje.profiler.ProfilerFilter.doFilter(ProfilerFilter.java:19)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.security.SecurityContextAssociationHandler.handleRequest(SecurityContextAssociationHandler.java:78)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:131)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+[0m[31m08:54:49,276 ERROR [stderr] (default task-16) 	at io.undertow.security.handlers.AuthenticationConstraintHandler.handleRequest(AuthenticationConstraintHandler.java:53)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.security.ServletSecurityConstraintHandler.handleRequest(ServletSecurityConstraintHandler.java:59)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.security.handlers.AuthenticationMechanismsHandler.handleRequest(AuthenticationMechanismsHandler.java:60)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.security.CachedAuthenticatedSessionHandler.handleRequest(CachedAuthenticatedSessionHandler.java:77)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.security.handlers.NotificationReceiverHandler.handleRequest(NotificationReceiverHandler.java:50)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.security.jacc.JACCContextIdHandler.handleRequest(JACCContextIdHandler.java:61)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.deployment.GlobalRequestControllerHandler.handleRequest(GlobalRequestControllerHandler.java:68)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:292)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:81)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:138)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:135)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.security.SecurityContextThreadSetupAction.lambda$create$0(SecurityContextThreadSetupAction.java:105)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+[0m[31m08:54:49,277 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at org.wildfly.extension.undertow.deployment.UndertowDeploymentInfoService$UndertowThreadSetupAction.lambda$create$0(UndertowDeploymentInfoService.java:1508)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:272)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:81)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:104)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:326)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:812)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at datadog.trace.instrumentation.undertow.UndertowRunnableWrapper.run(UndertowRunnableWrapper.java:27)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+[0m[31m08:54:49,278 ERROR [stderr] (default task-16) 	at java.lang.Thread.run(Thread.java:750)
+[0m[33m08:54:49,324 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-16) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==
+[0m[0m08:55:16,695 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-15) Destroying HttpSession after REST request
+[0m[0m08:55:22,784 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-10) Destroying HttpSession after REST request
+[0m[0m08:55:46,696 INFO  [org.jboss.seam.resteasy.ResteasyResourceAdapter] (default task-10) Destroying HttpSession after REST request
+[0m[33m08:55:59,280 WARN  [org.hibernate.engine.internal.StatefulPersistenceContext] (default task-11) HHH000179: Narrowing proxy to class org.jbpm.graph.node.TaskNode - this operation breaks ==

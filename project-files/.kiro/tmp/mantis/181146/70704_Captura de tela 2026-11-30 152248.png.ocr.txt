@@ -1,0 +1,26 @@
+€ select
+id processo parte,
+tp2.ds tipo parte
+fron
+client.tb processo parte pp
+inner join core.tb processo tp on
+pp.id processo trf = tp.id processo
+inner join client.tb tipo parte tp2 on
+pp.id tipo parte = tp2.id tipo parte
+vnere
+tp.nr processo = "O180716-77.2026.8.17.2001';|
+«
+
+b processo parte(s) | X
+
+selectin situacao, in participacão, id pessos, id processo parte, tp2.ds tipo parte fre| [ 7 Insira uma expre:
+
+[m situacao|/in participacao|id pessoa|id processo partelds tipo parte |
+
+k a | 1552l 32975442 |AUTOR(A) p
+k 1F | 4725446] 32975447 INDICIADO(A) ||
+E 1F | 27361 32975448 |DENUNCIADO(A) ||
+E 1F | 1862453| 32975446 | INVESTIGADO (A) ||
+
+E 1P 1 — 16890 32975445 /ACUSADO(A) — |
+

@@ -1,0 +1,44 @@
+[1g-isolado-000]
+
+REMETER PARA INSTÂNCIA SUPERIOR O  Cumsenoo20862-33.2015.8.17.2001 () - Remeter para instância superior
+EE AAUTO NORTE DISTRIBUIDORA DE PECAS LTDA X S. S. COSTA EXTINTORES LTDA - ME
+m | Pesquisar - a
+
+Clique aqui para consultar o pagamento das custas processuais.
+* PROCESSOS — ETIQUETAS
+o Não foi possível recuperar a assinatura do documento 'AR CITAÇÃO/INTIMAÇÃO S. S. COSTA EXTINTORES LTDA:'. Data/Hora: 15-12-2026 11:13:13 | Host: pje-2g-isolado-0.pje-2g-
+
+isolado.tipe-producao-pje.svc.cluster.local | URL: http:/localhost:8080/28/seam/resource/rest/pje-legacy/status/versao | Login: 9988877714 | Nome do usurio: Usuário da Remessa |
+º Perfil: TIPE / Servidor Remessa Processo | Falha na leil
+
+E
+
+D cumsen 0020862-33.2015.8.17.2001 ()
+Cancelamento de Protesto
+
+Mensagem x
+
+1Seção A da 12º Vara Cível da Capital / Juiz de Direito DADOSINICIAIS — ASSUNTOS — PARTES — VISU)
+= 'AUTO NORTE DISTRIBUIDORA DE PECAS LTDA X S. 5. COSTA EXTINTORES LTDA - ME Não foi possível recuperar a assinatura do documento 'AR
+ªºª'íªªw CITAÇÃO/INTIMAÇÃO S. S. COSTA EXTINTORES LTDA'. Data/Hor
+tO) Detalhes do Processo 12-2026 11:13:13 | Host: pje-2g-isolado-0.pje-2g-isolado.tipe-
+producao-pje.svc.cluster.local | URL:
+a E . PN 30 v Jurisdição http/Nocalhost:8080/28/seamresource/rest/pje-
+
+Recfe . TIPE legacy/status/versao | Login: 9988877714 | Nome do usurio:
+© Usuário da Remessa | Perfil: TJPE / Servidor Remessa Processo |
+Falha na leitura do documento PDF. Erro: nul
+
+Cancelamento de Protesto (7737)
+
+Polo Ativo Polo Passivo
+Participante Participante
+'AUTO NORTE DISTRIBUIDORA DE PECAS LTDA - CNPJ: 11.509.676/0001-21 S. S. COSTA EXTINTORES LTDA - ME - CNPJ: 12.498.007/0001-64 (APELADO(A))
+(APELANTE)
+RUY LYRA DA SILVA NETO - CPF: 073.888.324-75 (ADVOGADO(A)) (Inativo) S.T. EQUIPAMENTOS DE SEGURANCA LTDA - ME - CNPJ:; 19.982.696/0001-27
+
+3rc |o a
+Pelcadindo n R 80 51220%
+
+Qreaiss — EBE V USOOE
+

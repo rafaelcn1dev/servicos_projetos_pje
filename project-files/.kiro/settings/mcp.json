@@ -1,0 +1,329 @@
+{
+  "mcpServers": {
+    "pje-jud-homologacao-h06-1g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@shdbpostg01.tjpe.gov.br:5432/homologacao_integracao_nacional_pje_1g"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-jud-homologacao-h06-2g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@shdbpostg01.tjpe.gov.br:5432/homologacao_integracao_nacional_pje_2g"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-producao-1g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@spdbpostg1g03.tjpe.gov.br:5432/pje_jud1g_p"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-producao-2g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@spdbpostg2g03.tjpe.gov.br:5432/pje_jud2g_p"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-t1-1g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readwrite.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@shdbpostg01.tjpe.gov.br:5432/pje_jud1g_t1"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-t1-2g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readwrite.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@shdbpostg01.tjpe.gov.br:5432/pje_jud2g_t1"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-t2-1g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readwrite.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@shdbpostg01.tjpe.gov.br:5432/pje_jud1g_t2"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-t2-2g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readwrite.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://fsbr_rafac:rafac%40123@shdbpostg01.tjpe.gov.br:5432/pje_jud2g_21"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-jud-homologacao-h02-1g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://user_pje_jud1g:user_pje_jud1g@shdbpostg01.tjpe.gov.br:5432/pje_jud1g_h2"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-jud-homologacao-h02-2g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://user_pje_jud1g:user_pje_jud1g@shdbpostg01.tjpe.gov.br:5432/pje_jud2g_h2"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-jud-log-1g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://rafac:rafaclog1g@aws-pglog01.ccw0jz1u1cwa.sa-east-1.rds.amazonaws.com:5432/pje_jud1g_p_log"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "pje-jud-log-2g": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://rafac:rafaclog1g@aws-pglog01.ccw0jz1u1cwa.sa-east-1.rds.amazonaws.com:5432/pje_jud2g_p_log"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    },
+    "criminal": {
+      "command": "C:/Users/rafacTJ/AppData/Roaming/Python/Python313/Scripts/uv.exe",
+      "args": [
+        "run",
+        "--with",
+        "mcp==1.9.4",
+        "--with",
+        "pydantic==2.10.6",
+        "--with",
+        "psycopg2-binary",
+        "python",
+        "C:/dev/pje/.kiro/mcp-servers/pg_readonly.py"
+      ],
+      "env": {
+        "DATABASE_URI": "postgresql://user_pje_jud1g:user_pje_jud1g@shdbpostg01.tjpe.gov.br:5432/criminal"
+      },
+      "disabled": true,
+      "autoApprove": [
+        "test_connection",
+        "list_schemas",
+        "list_tables",
+        "describe_table",
+        "run_query"
+      ]
+    }
+  }
+}
